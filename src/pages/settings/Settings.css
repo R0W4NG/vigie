@@ -1,0 +1,46 @@
+.settings-list {
+  border-radius: 18px;
+  border: 1px solid var(--vigie-card-border);
+  margin-bottom: 14px;
+}
+
+.settings-list ion-list-header {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--vigie-muted);
+  min-height: 36px;
+}
+
+.settings-avatar {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  font-size: 1.2rem;
+  color: #fff;
+  background: var(--vigie-hero);
+}
+
+.settings-hint {
+  font-size: 0.78rem;
+  color: var(--vigie-muted);
+  padding: 0 20px;
+  margin: -6px 0 14px;
+  line-height: 1.4;
+}
+
+.learn-card h3 {
+  margin: 0 0 6px;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.learn-card p {
+  margin: 0 0 6px;
+  font-size: 0.88rem;
+  line-height: 1.5;
+}

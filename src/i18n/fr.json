@@ -1,0 +1,696 @@
+{
+  "tabs": {
+    "dashboard": "Accueil",
+    "portfolio": "Portefeuille",
+    "markets": "Marchés",
+    "news": "Actualités",
+    "settings": "Réglages"
+  },
+  "common": {
+    "all": "Tout",
+    "back": "Retour",
+    "cancel": "Annuler",
+    "close": "Fermer",
+    "delete": "Supprimer",
+    "demo": "DÉMO",
+    "details": "Détails",
+    "disclaimer": "Vigie est un outil de suivi. Les informations affichées ne constituent pas un conseil en investissement ni une recommandation d'achat ou de vente.",
+    "done": "Terminé",
+    "edit": "Modifier",
+    "loading": "Chargement…",
+    "off": "Désactivé",
+    "on": "Activé",
+    "remove": "Retirer",
+    "save": "Enregistrer",
+    "seeAll": "Tout voir",
+    "updatedAt": "Cours mis à jour à {{time}}"
+  },
+  "periods": {
+    "1D": "1 jour",
+    "1W": "1 semaine",
+    "1M": "1 mois",
+    "1Y": "1 an",
+    "ALL": "Tout"
+  },
+  "periodsShort": {
+    "1D": "1J",
+    "1W": "1S",
+    "1M": "1M",
+    "1Y": "1A",
+    "ALL": "Max"
+  },
+  "profiles": {
+    "beginner": "Débutant",
+    "intermediate": "Intermédiaire",
+    "expert": "Expérimenté"
+  },
+  "auth": {
+    "tagline": "Suivez vos investissements, simplement.",
+    "loginSubtitle": "Connectez-vous à votre compte",
+    "registerSubtitle": "Créez votre compte (stocké uniquement sur cet appareil)",
+    "username": "Nom d'utilisateur",
+    "usernameHelp": "3 à 20 caractères : lettres, chiffres, . _ -",
+    "password": "Mot de passe",
+    "passwordHelp": "Au moins 8 caractères, avec une lettre et un chiffre",
+    "confirmPassword": "Confirmer le mot de passe",
+    "displayName": "Prénom ou pseudo",
+    "emailOptional": "E-mail (facultatif)",
+    "investorProfile": "Expérience en bourse",
+    "remember": "Rester connecté",
+    "login": "Se connecter",
+    "noAccount": "Pas encore de compte ?",
+    "createAccount": "Créer un compte",
+    "haveAccount": "Déjà un compte ? Se connecter",
+    "withSample": "Commencer avec un portefeuille d'exemple (données fictives)",
+    "switchLang": "English",
+    "errors": {
+      "required": "Veuillez remplir les champs obligatoires.",
+      "usernameFormat": "Nom d'utilisateur invalide (3 à 20 caractères : lettres, chiffres, . _ -).",
+      "emailFormat": "Adresse e-mail invalide.",
+      "passwordWeak": "Mot de passe trop faible : au moins 8 caractères, avec une lettre et un chiffre.",
+      "passwordMismatch": "Les deux mots de passe ne correspondent pas.",
+      "userExists": "Ce nom d'utilisateur est déjà utilisé sur cet appareil.",
+      "invalidCredentials": "Nom d'utilisateur ou mot de passe incorrect.",
+      "wrongPassword": "Le mot de passe actuel est incorrect."
+    }
+  },
+  "errors": {
+    "unknown": "Une erreur inattendue s'est produite. Réessayez.",
+    "saveFailed": "Impossible d'enregistrer les données sur l'appareil.",
+    "searchFailed": "La recherche a échoué. Vérifiez votre connexion.",
+    "historyFailed": "Impossible de charger l'historique du cours.",
+    "newsFailed": "Impossible de charger les actualités. Tirez vers le bas pour réessayer.",
+    "symbolRequired": "Choisissez une action.",
+    "quantityPositive": "La quantité doit être un nombre positif.",
+    "pricePositive": "Le prix doit être un nombre positif.",
+    "feesPositive": "Les frais doivent être un nombre positif ou zéro.",
+    "dateInvalid": "Date invalide.",
+    "dateFuture": "La date ne peut pas être dans le futur.",
+    "sellTooMuch": "Vente impossible : vous ne déteniez que {{quantity}} action(s) à cette date.",
+    "deleteBreaksSells": "Suppression impossible : une vente ultérieure dépasserait alors la quantité détenue.",
+    "provider": {
+      "network": "Cours indisponibles : pas de connexion. Les derniers cours connus sont affichés.",
+      "unauthorized": "Clé d'API refusée par le fournisseur de données. Vérifiez la configuration.",
+      "rateLimit": "Trop de requêtes vers le fournisseur de données. Nouvel essai dans une minute.",
+      "unknown": "Le fournisseur de données ne répond pas correctement."
+    },
+    "crashTitle": "Un problème est survenu",
+    "crashText": "Cet écran n'a pas pu s'afficher. Vos données sont conservées sur l'appareil.",
+    "reload": "Relancer l'application"
+  },
+  "dashboard": {
+    "morning": "Bonjour {{name}}",
+    "afternoon": "Bon après-midi {{name}}",
+    "evening": "Bonsoir {{name}}",
+    "showAmounts": "Afficher les montants",
+    "hideAmounts": "Masquer les montants",
+    "customize": "Personnaliser",
+    "customizeText": "Choisissez les blocs affichés sur l'accueil.",
+    "totalValue": "Valeur totale",
+    "today": "aujourd'hui",
+    "invested": "Capital investi",
+    "unrealized": "Plus-/moins-value",
+    "totalGain": "Gain total",
+    "emptyTitle": "Votre portefeuille est vide",
+    "emptyText": "Ajoutez votre premier achat, ou chargez un portefeuille d'exemple pour découvrir l'application.",
+    "loadSample": "Charger un portefeuille d'exemple",
+    "evolution": "Évolution",
+    "noHistory": "Pas encore assez d'historique pour afficher un graphique.",
+    "snapshotsNote": "Historique construit à partir des valeurs enregistrées chaque jour par l'application (le fournisseur ne fournit pas d'historique).",
+    "goal": "Objectif",
+    "goalReached": "Objectif atteint 🎉",
+    "goalRemaining": "Encore {{amount}} pour atteindre l'objectif",
+    "movers": "Mouvements",
+    "moversDay": "Jour",
+    "moversTotal": "Depuis l'achat",
+    "best": "Meilleures",
+    "worst": "Moins bonnes",
+    "noneUp": "Aucune position en hausse",
+    "noneDown": "Aucune position en baisse",
+    "markets": "Bourses",
+    "recent": "Dernières opérations"
+  },
+  "widgets": {
+    "chart": "Graphique d'évolution",
+    "allocation": "Répartition",
+    "movers": "Meilleures et moins bonnes positions",
+    "markets": "Ouverture des bourses",
+    "recent": "Dernières opérations",
+    "goal": "Objectif",
+    "diversification": "Alertes de concentration"
+  },
+  "preferences": {
+    "showPercentages": "Afficher les variations en %"
+  },
+  "diversification": {
+    "title": "Concentration du portefeuille",
+    "company": "{{name}} représente {{pct}} du portefeuille (repère : {{limit}} %).",
+    "sector": "Le secteur {{name}} représente {{pct}} (repère : {{limit}} %).",
+    "country": "{{name}} représente {{pct}} (repère : {{limit}} %).",
+    "note": "Information sur le risque de concentration, pas une recommandation."
+  },
+  "allocation": {
+    "title": "Répartition",
+    "company": "Entreprise",
+    "sector": "Secteur",
+    "country": "Pays",
+    "currency": "Devise",
+    "others": "Autres"
+  },
+  "sectors": {
+    "tech": "Technologie",
+    "health": "Santé",
+    "finance": "Finance",
+    "consumer": "Consommation",
+    "industry": "Industrie",
+    "energy": "Énergie",
+    "other": "Autres"
+  },
+  "countries": {
+    "CH": "Suisse",
+    "US": "États-Unis",
+    "FR": "France",
+    "NL": "Pays-Bas",
+    "DE": "Allemagne",
+    "GB": "Royaume-Uni",
+    "JP": "Japon"
+  },
+  "markets": {
+    "title": "Marchés",
+    "searchPlaceholder": "Nom ou symbole (ex. Nestlé, AAPL)",
+    "noResults": "Aucune action trouvée.",
+    "demoNote": "Cours fictifs générés pour la démonstration.",
+    "watchlist": "Favoris",
+    "noFavorites": "Aucun favori",
+    "noFavoritesText": "Touchez l'étoile sur la fiche d'une action pour la suivre ici.",
+    "rankings": "Classements du jour",
+    "gainers": "Hausses",
+    "losers": "Baisses",
+    "rankingNote": "Parmi les actions proposées dans l'application. Un classement n'est pas une recommandation.",
+    "exchanges": "Places boursières",
+    "sectors": "Par secteur",
+    "names": {
+      "SIX": "SIX Swiss Exchange",
+      "EURONEXT": "Euronext",
+      "XETRA": "Xetra",
+      "LSE": "Bourse de Londres",
+      "NYSE": "New York",
+      "TSE": "Bourse de Tokyo"
+    }
+  },
+  "marketStatus": {
+    "open": "Ouverte",
+    "closed": "Fermée",
+    "lunch": "Pause, reprise à {{time}}",
+    "closesAt": "Ferme à {{time}}",
+    "opensAt": "Ouvre à {{time}}",
+    "opensOn": "Ouvre le {{date}}",
+    "holiday": "jour férié"
+  },
+  "portfolio": {
+    "title": "Portefeuille",
+    "addOperation": "Ajouter une opération",
+    "positions": "Positions",
+    "history": "Historique",
+    "stats": "Statistiques",
+    "emptyTitle": "Aucune position",
+    "emptyText": "Enregistrez un achat pour commencer à suivre votre portefeuille.",
+    "positionsCount_one": "{{count}} position",
+    "positionsCount_many": "{{count}} positions",
+    "positionsCount_other": "{{count}} positions",
+    "sortBy": "Trier par",
+    "sort": {
+      "value": "Valeur",
+      "performance": "Performance",
+      "day": "Variation du jour",
+      "name": "Nom"
+    },
+    "noPrice": "cours indisponible",
+    "changeNote": "Le % indique la plus-/moins-value par rapport au prix de revient (PRU).",
+    "changeDayNote": "Le % indique la variation depuis la clôture de la veille.",
+    "noOperations": "Aucune opération"
+  },
+  "position": {
+    "value": "Valeur",
+    "quantity": "Quantité",
+    "avgCost": "Prix de revient (PRU)",
+    "avgCostHelp": "PRU : prix moyen payé par action, frais d'achat compris.",
+    "invested": "Montant investi",
+    "dayChange": "Variation du jour",
+    "realized": "Gains réalisés (ventes)",
+    "dividends": "Dividendes nets",
+    "weight": "Poids dans le portefeuille",
+    "operations": "Opérations",
+    "seeStock": "Fiche action"
+  },
+  "tx": {
+    "newTitle": "Nouvelle opération",
+    "editTitle": "Modifier l'opération",
+    "types": {
+      "BUY": "Achat",
+      "SELL": "Vente",
+      "DIVIDEND": "Dividende"
+    },
+    "typesPlural": {
+      "BUY": "Achats",
+      "SELL": "Ventes",
+      "DIVIDEND": "Dividendes"
+    },
+    "chooseStock": "Choisir une action",
+    "currentPrice": "cours",
+    "quantity": "Quantité",
+    "sharesHeld": "Actions détenues",
+    "price": "Prix unitaire ({{currency}})",
+    "dividendPerShare": "Dividende par action ({{currency}})",
+    "fees": "Frais ({{currency}})",
+    "withholding": "Impôt retenu ({{currency}})",
+    "date": "Date",
+    "note": "Note (facultatif)",
+    "heldAtDate": "Actions détenues à cette date : {{quantity}}",
+    "totalCost": "Coût total",
+    "totalProceeds": "Montant reçu",
+    "netDividend": "Dividende net",
+    "added": "Opération ajoutée",
+    "updated": "Opération modifiée",
+    "deleted": "Opération supprimée",
+    "delete": "Supprimer l'opération",
+    "deleteTitle": "Supprimer cette opération ?",
+    "deleteText": "Les calculs du portefeuille seront mis à jour. Cette action est définitive."
+  },
+  "stats": {
+    "realized": "Gains réalisés",
+    "dividends": "Dividendes reçus",
+    "fees": "Frais payés",
+    "operations": "Opérations",
+    "operationsDetail": "achats / ventes / dividendes",
+    "capital": "Valeur et capital investi",
+    "capitalNote": "Ligne pointillée : capital investi. Courbe : valeur du portefeuille.",
+    "dividendsByMonth": "Dividendes par mois",
+    "noDividends": "Aucun dividende enregistré.",
+    "realizedByYear": "Gains réalisés par année",
+    "noSales": "Aucune vente enregistrée.",
+    "closedPositions": "Positions clôturées",
+    "realizedShort": "Résultat (ventes + dividendes)",
+    "currencyNote": "Montants convertis en {{currency}} au taux de change actuel."
+  },
+  "stock": {
+    "watch": "Ajouter aux favoris",
+    "unwatch": "Retirer des favoris",
+    "today": "Aujourd'hui",
+    "historyUnavailable": "L'historique des cours n'est pas disponible avec la formule gratuite du fournisseur de données.",
+    "periodChange": "Variation sur {{period}}",
+    "add": "Ajouter",
+    "alert": "Alerte",
+    "compare": "Comparer",
+    "myPosition": "Ma position",
+    "info": "Informations",
+    "sector": "Secteur",
+    "country": "Pays",
+    "currency": "Devise",
+    "previousClose": "Clôture précédente",
+    "dayRange": "Plus bas – plus haut du jour",
+    "periodRange": "Plus bas – plus haut ({{period}})",
+    "upcoming": "Prochains événements",
+    "marketHours": "Horaires de la bourse"
+  },
+  "compare": {
+    "title": "Comparer",
+    "add": "Ajouter une action",
+    "hint": "Ajoutez au moins deux actions pour comparer leur évolution en %.",
+    "unavailable": "Historique indisponible pour : {{symbols}}",
+    "performance": "Performance sur {{period}}",
+    "note": "Performances passées, en % dans la devise de chaque action. Elles ne préjugent pas des performances futures."
+  },
+  "news": {
+    "title": "Actualités",
+    "feed": "Fil",
+    "calendar": "Agenda",
+    "forYou": "Pour vous",
+    "sponsored": "Sponsorisé",
+    "fictional": "Fictif",
+    "inPortfolio": "En portefeuille",
+    "empty": "Aucune actualité",
+    "emptyText": "Activez d'autres catégories dans les réglages du contenu.",
+    "demoNote": "Mode démo : les actualités sont des exemples fictifs rédigés pour illustrer l'application.",
+    "noEvents": "Aucun événement à venir",
+    "calendarDemoNote": "Mode démo : dates et montants fictifs. Les vraies dates sont publiées par chaque entreprise.",
+    "calendarLiveNote": "Dates de résultats fournies par Finnhub, sous réserve de modification par les entreprises.",
+    "readSource": "Lire l'article à la source",
+    "sponsoredExplain": "Contenu sponsorisé : il est payé par un partenaire. Vigie ne recommande pas ce produit ou service.",
+    "categories": {
+      "general": "Marchés",
+      "portfolio": "Mes entreprises",
+      "opportunities": "Découvertes",
+      "dividends": "Dividendes",
+      "economy": "Économie",
+      "education": "Apprendre",
+      "partners": "Partenaires",
+      "brokers": "Courtiers"
+    }
+  },
+  "calendar": {
+    "types": {
+      "DIVIDEND": "Dividende",
+      "EARNINGS": "Résultats",
+      "ECONOMIC": "Économie",
+      "IPO": "Introduction en bourse"
+    },
+    "events": {
+      "dividend": "{{name}} : détachement du dividende ({{amount}})",
+      "earnings": "{{name}} : publication des résultats",
+      "snb": "Banque nationale suisse : décision de politique monétaire",
+      "ecb": "Banque centrale européenne : décision sur les taux",
+      "fed": "Réserve fédérale américaine : décision sur les taux",
+      "cpi": "Publication de l'inflation (indice des prix)",
+      "ipo": "Introduction en bourse prévue (exemple)"
+    }
+  },
+  "demoNews": {
+    "company1": {
+      "title": "{{name}} présente sa stratégie lors de sa journée investisseurs",
+      "summary": "Exemple fictif : la direction de {{name}} ({{symbol}}) a détaillé ses priorités pour les prochaines années. Ce texte illustre une actualité liée à une entreprise que vous suivez."
+    },
+    "company2": {
+      "title": "{{name}} : un analyste révise son estimation",
+      "summary": "Exemple fictif : une banque a modifié son estimation sur {{name}}. Les avis d'analystes sont des opinions, pas des certitudes."
+    },
+    "company3": {
+      "title": "{{name}} annonce un nouveau partenariat",
+      "summary": "Exemple fictif : {{name}} ({{symbol}}) a annoncé un accord commercial dans le secteur {{sector}}."
+    },
+    "company4": {
+      "title": "Volumes inhabituels sur l'action {{name}}",
+      "summary": "Exemple fictif : les échanges sur {{symbol}} ont été plus nombreux que d'habitude aujourd'hui. Un volume élevé ne dit rien sur la direction future du cours."
+    },
+    "dividend": {
+      "title": "{{name}} : prochain dividende le {{date}}",
+      "summary": "Exemple fictif : {{name}} détachera un dividende de {{amount}} par action. Le montant net reçu dépend de l'impôt anticipé de votre pays."
+    },
+    "earnings": {
+      "title": "{{name}} publiera ses résultats le {{date}}",
+      "summary": "Exemple fictif : la publication des résultats peut entraîner des variations de cours plus fortes que d'habitude."
+    },
+    "diversify": {
+      "title": "Votre portefeuille ne contient pas le secteur {{sector}}",
+      "summary": "Information : répartir ses placements entre plusieurs secteurs est une façon de réduire le risque. Vigie ne recommande aucune action en particulier."
+    },
+    "centralBank": {
+      "title": "Banques centrales : les marchés attendent les prochaines décisions",
+      "summary": "Exemple fictif : les décisions sur les taux d'intérêt influencent souvent les bourses et les devises."
+    },
+    "inflation": {
+      "title": "Inflation : de nouveaux chiffres publiés cette semaine",
+      "summary": "Exemple fictif : l'inflation mesure la hausse des prix. Elle influence les taux d'intérêt et donc la valorisation des entreprises."
+    },
+    "markets": {
+      "title": "Séance contrastée sur les marchés européens",
+      "summary": "Exemple fictif : les indices ont évolué de façon différente selon les secteurs, avec le secteur {{sector}} parmi les plus actifs."
+    },
+    "sector": {
+      "title": "Le secteur {{sector}} sous les projecteurs",
+      "summary": "Exemple fictif : plusieurs entreprises du secteur {{sector}} ont publié des informations cette semaine."
+    },
+    "ipo": {
+      "title": "Une introduction en bourse attendue ce trimestre",
+      "summary": "Exemple fictif : une nouvelle entreprise prévoit d'entrer en bourse. Les introductions en bourse peuvent être très volatiles."
+    },
+    "education1": {
+      "title": "Comprendre le prix de revient unitaire (PRU)",
+      "summary": "Le PRU est le prix moyen payé par action, frais compris. C'est la référence utilisée par Vigie pour calculer votre plus-value ou moins-value."
+    },
+    "education2": {
+      "title": "Dividende brut ou net : quelle différence ?",
+      "summary": "Le dividende brut est annoncé par l'entreprise. Le net est ce que vous recevez après l'impôt retenu à la source (35 % en Suisse, récupérable sous conditions)."
+    },
+    "partner": {
+      "title": "Exemple de publicité : application de budget",
+      "summary": "Ceci est un exemple de contenu sponsorisé, affiché uniquement si vous l'avez accepté dans les réglages. Il n'existe pas de vrai partenaire dans cette version."
+    },
+    "broker": {
+      "title": "Exemple de publicité : courtier en ligne",
+      "summary": "Ceci est un exemple d'annonce d'un courtier. Comparez toujours les frais et les conditions avant d'ouvrir un compte. Contenu fictif."
+    }
+  },
+  "alerts": {
+    "title": "Alertes de prix",
+    "create": "Créer une alerte",
+    "newTitle": "Nouvelle alerte",
+    "editTitle": "Modifier l'alerte",
+    "emptyTitle": "Aucune alerte",
+    "emptyText": "Soyez prévenu quand une action atteint un prix ou varie fortement.",
+    "kind": "Type d'alerte",
+    "thresholdPrice": "Prix ({{currency}})",
+    "thresholdPct": "Seuil (%)",
+    "frequency": "Fréquence",
+    "active": "Active",
+    "met": "Atteinte",
+    "saved": "Alerte enregistrée",
+    "deleted": "Alerte supprimée",
+    "delete": "Supprimer l'alerte",
+    "lastTriggered": "dernière le {{date}}",
+    "currentGain": "Actuellement : {{pct}}.",
+    "notificationsOff": "Les notifications sont désactivées : les alertes s'affichent seulement dans l'application.",
+    "note": "Les alertes sont vérifiées à chaque mise à jour des cours (toutes les 60 secondes) tant que l'application est ouverte ou en arrière-plan récent. Elles informent, elles ne conseillent pas.",
+    "notifyTitle": "Alerte · {{name}}",
+    "errors": {
+      "threshold": "Le seuil doit être un nombre positif.",
+      "noPosition": "Ce type d'alerte nécessite une position dans votre portefeuille."
+    },
+    "kindNames": {
+      "PRICE_ABOVE": "Le prix dépasse",
+      "PRICE_BELOW": "Le prix descend sous",
+      "DAY_UP": "Hausse du jour supérieure à",
+      "DAY_DOWN": "Baisse du jour supérieure à",
+      "POSITION_GAIN": "Ma position gagne plus de",
+      "POSITION_LOSS": "Ma position perd plus de"
+    },
+    "kinds": {
+      "PRICE_ABOVE": "Prix au-dessus de {{value}}",
+      "PRICE_BELOW": "Prix en dessous de {{value}}",
+      "DAY_UP": "Hausse du jour de plus de {{value}}",
+      "DAY_DOWN": "Baisse du jour de plus de {{value}}",
+      "POSITION_GAIN": "Position en gain de plus de {{value}}",
+      "POSITION_LOSS": "Position en perte de plus de {{value}}"
+    },
+    "help": {
+      "PRICE_ABOVE": "Vous serez prévenu quand le cours atteindra ou dépassera ce prix.",
+      "PRICE_BELOW": "Vous serez prévenu quand le cours descendra à ce prix ou en dessous.",
+      "DAY_UP": "Variation par rapport à la clôture de la veille.",
+      "DAY_DOWN": "Variation par rapport à la clôture de la veille.",
+      "POSITION_GAIN": "Comparé à votre prix de revient (PRU).",
+      "POSITION_LOSS": "Comparé à votre prix de revient (PRU). Utile pour surveiller un risque de perte important."
+    },
+    "frequencies": {
+      "ONCE": "Une seule fois",
+      "DAILY": "Au plus une fois par jour",
+      "HOURLY": "Au plus une fois par heure"
+    },
+    "notify": {
+      "PRICE_ABOVE": "{{name}} cote {{value}}, au-dessus de votre seuil de {{threshold}}.",
+      "PRICE_BELOW": "{{name}} cote {{value}}, sous votre seuil de {{threshold}}.",
+      "DAY_UP": "{{name}} progresse de {{value}} aujourd'hui (seuil : {{threshold}}).",
+      "DAY_DOWN": "{{name}} recule de {{value}} aujourd'hui (seuil : {{threshold}}).",
+      "POSITION_GAIN": "Votre position {{name}} affiche {{value}} par rapport au PRU (seuil : {{threshold}}).",
+      "POSITION_LOSS": "Votre position {{name}} affiche {{value}} par rapport au PRU (seuil : {{threshold}})."
+    }
+  },
+  "notif": {
+    "enabled": "Autoriser les notifications",
+    "groupMarkets": "Ouverture des bourses",
+    "marketOpen": "Me prévenir à l'ouverture",
+    "marketOpenHelp": "Une notification à l'heure d'ouverture de chaque bourse choisie, uniquement les jours de cotation.",
+    "localTime": "heure locale",
+    "holidaysNote": "Les week-ends et jours fériés de chaque bourse sont pris en compte. Les heures sont converties dans votre fuseau horaire, changement d'heure compris.",
+    "groupAlerts": "Alertes de prix",
+    "priceUp": "Alertes de hausse",
+    "priceDown": "Alertes de baisse",
+    "manageAlerts": "Gérer mes alertes",
+    "alertsNote": "Les alertes de prix sont vérifiées pendant que l'application est active. Un service serveur (push) serait nécessaire pour les vérifier application fermée.",
+    "groupOther": "Autres",
+    "weeklyRecap": "Résumé hebdomadaire",
+    "weeklyRecapHelp": "Le vendredi à 18 h, un rappel pour consulter l'évolution de la semaine.",
+    "nextOpenings": "Prochaines ouvertures",
+    "test": "Envoyer une notification de test",
+    "testTitle": "Vigie · Test",
+    "testBody": "Les notifications fonctionnent sur cet appareil.",
+    "testSent": "Notification de test envoyée",
+    "denied": "Notifications refusées par l'appareil",
+    "deniedHelp": "Les notifications sont bloquées. Autorisez-les dans les réglages du téléphone (Applications › Vigie › Notifications).",
+    "unsupported": "Ce navigateur ne permet pas les notifications. Elles fonctionnent dans l'application Android.",
+    "marketOpenTitle": "{{flag}} {{market}} est ouverte",
+    "marketOpenBody": "La bourse de {{city}} vient d'ouvrir ({{local}} heure locale, {{time}} chez vous).",
+    "recapTitle": "Votre semaine en bourse",
+    "recapBody": "Les marchés ferment pour le week-end : consultez l'évolution de votre portefeuille.",
+    "channels": {
+      "markets": "Ouverture des bourses",
+      "alerts": "Alertes de prix",
+      "recap": "Résumé hebdomadaire"
+    },
+    "exactHelp": "Les notifications peuvent arriver avec quelques minutes de décalage. Pour qu'elles arrivent pile à l'ouverture des bourses, autorisez « Alarmes et rappels » pour Vigie.",
+    "exactAllow": "Autoriser l'heure exacte"
+  },
+  "content": {
+    "categories": "Catégories d'actualités",
+    "ads": "Publicité",
+    "adsEnabled": "Afficher des contenus publicitaires",
+    "adsHelp": "Désactivé : aucune publicité n'est affichée.",
+    "sponsored": "Contenus sponsorisés dans le fil",
+    "adsNote": "Les contenus sponsorisés sont toujours signalés par l'étiquette « Sponsorisé » et limités à un tous les cinq articles.",
+    "help": {
+      "portfolio": "Actualités des entreprises que vous possédez ou suivez",
+      "general": "Tendances générales des marchés",
+      "dividends": "Dates de détachement et montants",
+      "economy": "Banques centrales, inflation, conjoncture",
+      "opportunities": "Secteurs et entreprises que vous ne suivez pas encore",
+      "education": "Fiches pour comprendre la bourse",
+      "partners": "Offres de partenaires (sponsorisé)",
+      "brokers": "Annonces de courtiers (sponsorisé)"
+    }
+  },
+  "prefs": {
+    "display": "Affichage",
+    "theme": "Thème",
+    "themes": {
+      "system": "Système",
+      "light": "Clair",
+      "dark": "Sombre"
+    },
+    "language": "Langue",
+    "currency": "Devise de référence",
+    "timezone": "Fuseau horaire",
+    "device": "appareil",
+    "discreet": "Mode discret",
+    "discreetHelp": "Masque vos montants personnels (utile en public).",
+    "dashboard": "Accueil",
+    "goal": "Objectif de valeur ({{currency}})",
+    "goalPlaceholder": "ex. 50000",
+    "data": "Données",
+    "dataSource": "Source des cours",
+    "modes": {
+      "demo": "Démo (fictif)",
+      "live": "Réel (Finnhub)"
+    },
+    "liveHelp": "Mode réel : cours Finnhub (actions américaines avec la formule gratuite). Les autres places restent indisponibles.",
+    "liveUnavailable": "Mode réel indisponible : aucune clé d'API Finnhub n'est configurée (voir README).",
+    "sampleLoaded": "Portefeuille d'exemple chargé",
+    "clear": "Effacer toutes mes opérations",
+    "clearTitle": "Effacer le portefeuille ?",
+    "clearText": "Toutes les opérations et l'historique seront supprimés. Vos réglages et alertes sont conservés.",
+    "cleared": "Portefeuille effacé"
+  },
+  "profile": {
+    "title": "Profil",
+    "saved": "Profil enregistré",
+    "memberSince": "Compte créé le {{date}}",
+    "changePassword": "Changer le mot de passe",
+    "currentPassword": "Mot de passe actuel",
+    "newPassword": "Nouveau mot de passe",
+    "passwordChanged": "Mot de passe modifié",
+    "logout": "Se déconnecter",
+    "delete": "Supprimer mon compte",
+    "deleteTitle": "Supprimer le compte ?",
+    "deleteText": "Votre compte, votre portefeuille, vos alertes et vos réglages seront définitivement effacés de cet appareil.",
+    "deleteConfirm": "Supprimer définitivement",
+    "privacy": "Vos données restent sur cet appareil. Le mot de passe n'est jamais enregistré en clair : seule une empreinte (PBKDF2) est conservée."
+  },
+  "settings": {
+    "title": "Réglages",
+    "groupApp": "Application",
+    "groupTools": "Outils",
+    "groupInfo": "Informations",
+    "account": "Compte",
+    "notifications": "Notifications",
+    "alerts": "Alertes de prix",
+    "content": "Actualités et publicité",
+    "preferences": "Préférences",
+    "simulator": "Simulateur d'épargne",
+    "learn": "Apprendre",
+    "about": "À propos et confidentialité"
+  },
+  "sim": {
+    "initial": "Capital de départ ({{currency}})",
+    "monthly": "Versement mensuel ({{currency}})",
+    "rate": "Rendement annuel supposé : {{rate}} %",
+    "years": "Durée : {{years}} ans",
+    "final": "Valeur estimée",
+    "invested": "Total versé",
+    "interest": "Intérêts composés",
+    "disclaimer": "Simulation pédagogique : le rendement est une hypothèse que vous choisissez, constant chaque année. Les marchés réels varient et peuvent baisser. Ce n'est ni une prévision ni un conseil."
+  },
+  "learn": {
+    "intro": "Les notions de base pour comprendre les chiffres affichés dans Vigie. Contenu informatif, sans conseil.",
+    "topics": {
+      "share": {
+        "title": "Qu'est-ce qu'une action ?",
+        "text": "Une action est une petite part d'une entreprise. Son prix varie selon l'offre et la demande en bourse.",
+        "example": "Avec 10 actions Nestlé, vous possédez une infime partie de Nestlé."
+      },
+      "avgCost": {
+        "title": "Prix de revient unitaire (PRU)",
+        "text": "Le prix moyen payé par action, frais d'achat compris. Il change à chaque achat, mais pas lors d'une vente.",
+        "example": "10 actions à 100 + 10 actions à 120, frais 10 : PRU = (1000 + 1200 + 10) / 20 = 110,50."
+      },
+      "unrealized": {
+        "title": "Plus-value latente ou réalisée",
+        "text": "Latente : gain ou perte « sur le papier » tant que vous n'avez pas vendu. Réalisée : gain ou perte définitif après une vente.",
+        "example": "PRU 110, cours 130 : +20 par action de plus-value latente."
+      },
+      "dividend": {
+        "title": "Dividende",
+        "text": "Une partie du bénéfice versée aux actionnaires, souvent une fois par an en Suisse. Un impôt peut être retenu à la source.",
+        "example": "Dividende brut 3 CHF, impôt anticipé 35 % : 1,95 CHF net par action."
+      },
+      "diversification": {
+        "title": "Diversification",
+        "text": "Répartir son argent entre plusieurs entreprises, secteurs et pays limite l'impact d'un problème sur une seule entreprise.",
+        "example": "Vigie signale quand une seule entreprise dépasse 25 % du portefeuille."
+      },
+      "currency": {
+        "title": "Risque de change",
+        "text": "Une action américaine cote en dollars. Si le dollar baisse face au franc, votre position perd de la valeur en CHF même si le cours ne bouge pas.",
+        "example": "Vigie convertit tout dans votre devise avec les taux de la Banque centrale européenne."
+      },
+      "fees": {
+        "title": "Frais",
+        "text": "Courtage, droits de garde, droits de timbre : les frais réduisent le rendement, surtout sur de petits montants.",
+        "example": "40 CHF de frais sur un achat de 500 CHF représentent 8 % du montant."
+      },
+      "volatility": {
+        "title": "Volatilité",
+        "text": "L'ampleur des variations d'un cours. Une action très volatile peut fortement monter ou baisser en peu de temps.",
+        "example": "Une hausse de 10 % en un jour signale une forte volatilité."
+      },
+      "marketHours": {
+        "title": "Horaires des bourses",
+        "text": "Chaque bourse a ses heures d'ouverture et ses jours fériés. Hors séance, le cours affiché est celui de la dernière clôture.",
+        "example": "New York ouvre à 9 h 30 heure locale, soit 15 h 30 en Suisse la plupart de l'année."
+      },
+      "risk": {
+        "title": "Risque de perte",
+        "text": "La valeur d'un placement en actions peut baisser, parfois fortement. Les performances passées ne garantissent pas les performances futures.",
+        "example": "N'investissez que de l'argent dont vous n'aurez pas besoin à court terme."
+      }
+    }
+  },
+  "about": {
+    "version": "Version {{version}}",
+    "notAdvice": "Vigie est un outil de suivi et d'information. Il ne fournit aucun conseil en investissement, aucune recommandation d'achat ou de vente, et n'est pas un service financier agréé.",
+    "dataTitle": "Sources des données",
+    "dataDemo": "Mode démo : les cours, l'historique, les actualités et l'agenda sont FICTIFS, générés par l'application. Les noms d'entreprises sont réels, mais pas les prix. Toutes ces données portent l'étiquette « DÉMO » ou « Fictif ».",
+    "dataLive": "Mode réel : cours et actualités fournis par Finnhub (finnhub.io). Les cours peuvent être différés.",
+    "fx": "Taux de change",
+    "fxEcb": "BCE, publiés le {{date}}",
+    "fxFallback": "Taux approximatifs (hors ligne)",
+    "hours": "Horaires et jours fériés",
+    "hoursValue": "Règles officielles des bourses",
+    "marketsTitle": "Bourses suivies",
+    "marketsText": "Horaires locaux de la séance continue. Demi-journées et fermetures exceptionnelles : voir le site officiel de chaque bourse.",
+    "lunch": "pause",
+    "privacyTitle": "Confidentialité",
+    "privacy1": "Votre compte et votre portefeuille sont enregistrés uniquement sur cet appareil. Aucune donnée personnelle n'est envoyée à un serveur Vigie.",
+    "privacy2": "Le mot de passe est protégé par une empreinte PBKDF2 (100 000 itérations, sel aléatoire). Il n'est jamais stocké en clair.",
+    "privacy3": "Seuls les symboles des actions sont envoyés aux fournisseurs de cours et de taux de change. Vous pouvez supprimer votre compte à tout moment.",
+    "projectTitle": "Projet",
+    "project": "Application réalisée dans le cadre du module 335 (Réaliser une application pour mobile), avec Ionic React et Capacitor."
+  }
+}

@@ -1,0 +1,92 @@
+.dash-greeting {
+  font-size: 1.05rem;
+}
+
+/* Titre aligné à gauche : il ne passe pas sous les boutons de la barre */
+.dash-title {
+  text-align: left;
+  padding-inline: 16px 150px;
+}
+
+.dash-hero {
+  background: var(--vigie-hero);
+  color: #fff;
+  border-radius: 24px;
+  margin: 6px 16px 16px;
+  padding: 20px 18px 16px;
+  box-shadow: 0 14px 30px rgba(11, 31, 58, 0.18);
+}
+
+.dash-hero-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.85rem;
+  color: #c7d6ee;
+}
+
+.dash-hero-value {
+  font-size: 2.1rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  margin: 6px 0 8px;
+}
+
+.dash-hero-change {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Sur fond bleu marine, on éclaircit les couleurs des pastilles */
+.dash-hero .v-change.up {
+  color: #6ee7b7;
+  background: rgba(110, 231, 183, 0.14);
+}
+
+.dash-hero .v-change.down {
+  color: #fca5a5;
+  background: rgba(252, 165, 165, 0.14);
+}
+
+.dash-hero .v-change.flat {
+  color: #dbe5f5;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.dash-hero-muted {
+  color: #c7d6ee;
+  font-size: 0.8rem;
+}
+
+.dash-hero-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  margin-top: 16px;
+  padding-top: 14px;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.dash-hero-stats span {
+  display: block;
+  font-size: 0.7rem;
+  color: #b4c5e0;
+  margin-bottom: 3px;
+}
+
+.dash-hero-stats strong {
+  font-size: 0.88rem;
+  font-weight: 700;
+}
+
+.dash-hero-stats small {
+  display: block;
+  font-weight: 600;
+  color: #c7d6ee;
+}
+
+.dash-note {
+  font-size: 0.78rem;
+  margin: 8px 0 0;
+}

@@ -1,0 +1,138 @@
+/* ==========================================================================
+   Vigie — identité visuelle
+   Bleu marine (confiance, sérieux financier), vert pour les hausses, rouge pour les baisses.
+   Le thème sombre est activé par la classe "ion-palette-dark" sur <html> (réglage de l'app).
+   ========================================================================== */
+
+:root {
+  --ion-font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+
+  /* Couleur principale : bleu marine */
+  --ion-color-primary: #12305a;
+  --ion-color-primary-rgb: 18, 48, 90;
+  --ion-color-primary-contrast: #ffffff;
+  --ion-color-primary-contrast-rgb: 255, 255, 255;
+  --ion-color-primary-shade: #102a4f;
+  --ion-color-primary-tint: #2a456b;
+
+  /* Accent bleu vif (liens, sélection) */
+  --ion-color-secondary: #2f6fed;
+  --ion-color-secondary-rgb: 47, 111, 237;
+  --ion-color-secondary-contrast: #ffffff;
+  --ion-color-secondary-contrast-rgb: 255, 255, 255;
+  --ion-color-secondary-shade: #2962d1;
+  --ion-color-secondary-tint: #447def;
+
+  /* Hausse / gain */
+  --ion-color-success: #0f9d6b;
+  --ion-color-success-rgb: 15, 157, 107;
+  --ion-color-success-contrast: #ffffff;
+  --ion-color-success-contrast-rgb: 255, 255, 255;
+  --ion-color-success-shade: #0d8a5e;
+  --ion-color-success-tint: #27a77a;
+
+  /* Baisse / perte */
+  --ion-color-danger: #d9434f;
+  --ion-color-danger-rgb: 217, 67, 79;
+  --ion-color-danger-contrast: #ffffff;
+  --ion-color-danger-contrast-rgb: 255, 255, 255;
+  --ion-color-danger-shade: #bf3b46;
+  --ion-color-danger-tint: #dd5661;
+
+  /* Or : avertissements, contenus sponsorisés */
+  --ion-color-warning: #c98a12;
+  --ion-color-warning-rgb: 201, 138, 18;
+  --ion-color-warning-contrast: #ffffff;
+  --ion-color-warning-contrast-rgb: 255, 255, 255;
+  --ion-color-warning-shade: #b17910;
+  --ion-color-warning-tint: #ce962a;
+
+  --ion-background-color: #f3f5f9;
+  --ion-background-color-rgb: 243, 245, 249;
+  --ion-text-color: #0f172a;
+  --ion-text-color-rgb: 15, 23, 42;
+  --ion-toolbar-background: #f3f5f9;
+  --ion-toolbar-border-color: transparent;
+  --ion-tab-bar-background: #ffffff;
+  --ion-tab-bar-border-color: #e6eaf1;
+  --ion-tab-bar-color: #8a94a6;
+  --ion-tab-bar-color-selected: #12305a;
+  --ion-item-background: transparent;
+  --ion-border-color: #e6eaf1;
+
+  /* Variables propres à Vigie */
+  --vigie-card: #ffffff;
+  --vigie-card-border: #e9edf3;
+  --vigie-muted: #64748b;
+  --vigie-grid: #e8ecf3;
+  --vigie-gain: #0f9d6b;
+  --vigie-loss: #d9434f;
+  --vigie-gain-bg: rgba(15, 157, 107, 0.1);
+  --vigie-loss-bg: rgba(217, 67, 79, 0.1);
+  --vigie-accent: #2f6fed;
+  --vigie-hero: linear-gradient(150deg, #0b1f3a 0%, #16386a 100%);
+  --vigie-c1: #2f6fed;
+  --vigie-c2: #0f9d6b;
+  --vigie-c3: #f59e0b;
+  --vigie-c4: #8b5cf6;
+  --vigie-c5: #ec4899;
+  --vigie-c6: #14b8a6;
+  --vigie-c7: #94a3b8;
+}
+
+/* ----- Thème sombre ----- */
+:root.ion-palette-dark {
+  --ion-color-primary: #7ea6ff;
+  --ion-color-primary-rgb: 126, 166, 255;
+  --ion-color-primary-contrast: #0a101d;
+  --ion-color-primary-contrast-rgb: 10, 16, 29;
+  --ion-color-primary-shade: #6f92e0;
+  --ion-color-primary-tint: #8bafff;
+
+  --ion-color-success: #34d399;
+  --ion-color-success-rgb: 52, 211, 153;
+  --ion-color-success-contrast: #0a101d;
+  --ion-color-success-contrast-rgb: 10, 16, 29;
+  --ion-color-success-shade: #2eba87;
+  --ion-color-success-tint: #48d7a3;
+
+  --ion-color-danger: #f87171;
+  --ion-color-danger-rgb: 248, 113, 113;
+  --ion-color-danger-contrast: #0a101d;
+  --ion-color-danger-contrast-rgb: 10, 16, 29;
+  --ion-color-danger-shade: #da6363;
+  --ion-color-danger-tint: #f97f7f;
+
+  --ion-color-warning: #e3b341;
+  --ion-color-warning-rgb: 227, 179, 65;
+
+  --ion-background-color: #0a101d;
+  --ion-background-color-rgb: 10, 16, 29;
+  --ion-text-color: #e6ebf5;
+  --ion-text-color-rgb: 230, 235, 245;
+  --ion-toolbar-background: #0a101d;
+  --ion-tab-bar-background: #0f1727;
+  --ion-tab-bar-border-color: #1c2638;
+  --ion-tab-bar-color: #6b7891;
+  --ion-tab-bar-color-selected: #7ea6ff;
+  --ion-item-background: transparent;
+  --ion-border-color: #1f2a3e;
+
+  --vigie-card: #121a2b;
+  --vigie-card-border: #1c2638;
+  --vigie-muted: #8b98b0;
+  --vigie-grid: #1f2a3e;
+  --vigie-gain: #34d399;
+  --vigie-loss: #f87171;
+  --vigie-gain-bg: rgba(52, 211, 153, 0.12);
+  --vigie-loss-bg: rgba(248, 113, 113, 0.12);
+  --vigie-accent: #7ea6ff;
+  --vigie-hero: linear-gradient(150deg, #122447 0%, #0f1b33 100%);
+  --vigie-c1: #7ea6ff;
+  --vigie-c2: #34d399;
+  --vigie-c3: #fbbf24;
+  --vigie-c4: #a78bfa;
+  --vigie-c5: #f472b6;
+  --vigie-c6: #2dd4bf;
+  --vigie-c7: #64748b;
+}

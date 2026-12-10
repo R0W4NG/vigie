@@ -1,0 +1,695 @@
+{
+  "tabs": {
+    "dashboard": "Home",
+    "portfolio": "Portfolio",
+    "markets": "Markets",
+    "news": "News",
+    "settings": "Settings"
+  },
+  "common": {
+    "all": "All",
+    "back": "Back",
+    "cancel": "Cancel",
+    "close": "Close",
+    "delete": "Delete",
+    "demo": "DEMO",
+    "details": "Details",
+    "disclaimer": "Vigie is a tracking tool. The information shown is not investment advice nor a recommendation to buy or sell.",
+    "done": "Done",
+    "edit": "Edit",
+    "loading": "Loading…",
+    "off": "Off",
+    "on": "On",
+    "remove": "Remove",
+    "save": "Save",
+    "seeAll": "See all",
+    "updatedAt": "Prices updated at {{time}}"
+  },
+  "periods": {
+    "1D": "1 day",
+    "1W": "1 week",
+    "1M": "1 month",
+    "1Y": "1 year",
+    "ALL": "All"
+  },
+  "periodsShort": {
+    "1D": "1D",
+    "1W": "1W",
+    "1M": "1M",
+    "1Y": "1Y",
+    "ALL": "Max"
+  },
+  "profiles": {
+    "beginner": "Beginner",
+    "intermediate": "Intermediate",
+    "expert": "Experienced"
+  },
+  "auth": {
+    "tagline": "Track your investments, simply.",
+    "loginSubtitle": "Sign in to your account",
+    "registerSubtitle": "Create your account (stored only on this device)",
+    "username": "Username",
+    "usernameHelp": "3 to 20 characters: letters, digits, . _ -",
+    "password": "Password",
+    "passwordHelp": "At least 8 characters, with a letter and a digit",
+    "confirmPassword": "Confirm password",
+    "displayName": "First name or nickname",
+    "emailOptional": "Email (optional)",
+    "investorProfile": "Investing experience",
+    "remember": "Stay signed in",
+    "login": "Sign in",
+    "noAccount": "No account yet?",
+    "createAccount": "Create an account",
+    "haveAccount": "Already have an account? Sign in",
+    "withSample": "Start with a sample portfolio (fictional data)",
+    "switchLang": "Français",
+    "errors": {
+      "required": "Please fill in the required fields.",
+      "usernameFormat": "Invalid username (3 to 20 characters: letters, digits, . _ -).",
+      "emailFormat": "Invalid email address.",
+      "passwordWeak": "Password too weak: at least 8 characters, with a letter and a digit.",
+      "passwordMismatch": "The two passwords do not match.",
+      "userExists": "This username is already used on this device.",
+      "invalidCredentials": "Incorrect username or password.",
+      "wrongPassword": "The current password is incorrect."
+    }
+  },
+  "errors": {
+    "unknown": "An unexpected error occurred. Please try again.",
+    "saveFailed": "Could not save data on the device.",
+    "searchFailed": "Search failed. Check your connection.",
+    "historyFailed": "Could not load the price history.",
+    "newsFailed": "Could not load the news. Pull down to retry.",
+    "symbolRequired": "Choose a stock.",
+    "quantityPositive": "Quantity must be a positive number.",
+    "pricePositive": "Price must be a positive number.",
+    "feesPositive": "Fees must be a positive number or zero.",
+    "dateInvalid": "Invalid date.",
+    "dateFuture": "The date cannot be in the future.",
+    "sellTooMuch": "Cannot sell: you only held {{quantity}} share(s) on that date.",
+    "deleteBreaksSells": "Cannot delete: a later sale would then exceed the quantity held.",
+    "provider": {
+      "network": "Prices unavailable: no connection. Last known prices are shown.",
+      "unauthorized": "API key rejected by the data provider. Check the configuration.",
+      "rateLimit": "Too many requests to the data provider. Retrying in a minute.",
+      "unknown": "The data provider is not responding correctly."
+    },
+    "crashTitle": "Something went wrong",
+    "crashText": "This screen could not be displayed. Your data is kept on the device.",
+    "reload": "Restart the app"
+  },
+  "dashboard": {
+    "morning": "Good morning {{name}}",
+    "afternoon": "Good afternoon {{name}}",
+    "evening": "Good evening {{name}}",
+    "showAmounts": "Show amounts",
+    "hideAmounts": "Hide amounts",
+    "customize": "Customize",
+    "customizeText": "Choose the blocks shown on the home screen.",
+    "totalValue": "Total value",
+    "today": "today",
+    "invested": "Invested capital",
+    "unrealized": "Unrealized gain/loss",
+    "totalGain": "Total gain",
+    "emptyTitle": "Your portfolio is empty",
+    "emptyText": "Add your first purchase, or load a sample portfolio to explore the app.",
+    "loadSample": "Load a sample portfolio",
+    "evolution": "Performance",
+    "noHistory": "Not enough history yet to display a chart.",
+    "snapshotsNote": "History built from the values recorded daily by the app (the provider offers no price history).",
+    "goal": "Goal",
+    "goalReached": "Goal reached 🎉",
+    "goalRemaining": "{{amount}} left to reach your goal",
+    "movers": "Movers",
+    "moversDay": "Day",
+    "moversTotal": "Since purchase",
+    "best": "Top",
+    "worst": "Bottom",
+    "noneUp": "No position up",
+    "noneDown": "No position down",
+    "markets": "Exchanges",
+    "recent": "Recent transactions"
+  },
+  "widgets": {
+    "chart": "Performance chart",
+    "allocation": "Allocation",
+    "movers": "Top and bottom positions",
+    "markets": "Exchange openings",
+    "recent": "Recent transactions",
+    "goal": "Goal",
+    "diversification": "Concentration warnings"
+  },
+  "preferences": {
+    "showPercentages": "Show changes in %"
+  },
+  "diversification": {
+    "title": "Portfolio concentration",
+    "company": "{{name}} makes up {{pct}} of the portfolio (benchmark: {{limit}}%).",
+    "sector": "The {{name}} sector makes up {{pct}} (benchmark: {{limit}}%).",
+    "country": "{{name}} makes up {{pct}} (benchmark: {{limit}}%).",
+    "note": "Information about concentration risk, not a recommendation."
+  },
+  "allocation": {
+    "title": "Allocation",
+    "company": "Company",
+    "sector": "Sector",
+    "country": "Country",
+    "currency": "Currency",
+    "others": "Others"
+  },
+  "sectors": {
+    "tech": "Technology",
+    "health": "Healthcare",
+    "finance": "Finance",
+    "consumer": "Consumer",
+    "industry": "Industrials",
+    "energy": "Energy",
+    "other": "Other"
+  },
+  "countries": {
+    "CH": "Switzerland",
+    "US": "United States",
+    "FR": "France",
+    "NL": "Netherlands",
+    "DE": "Germany",
+    "GB": "United Kingdom",
+    "JP": "Japan"
+  },
+  "markets": {
+    "title": "Markets",
+    "searchPlaceholder": "Name or symbol (e.g. Nestlé, AAPL)",
+    "noResults": "No stock found.",
+    "demoNote": "Fictional prices generated for the demo.",
+    "watchlist": "Watchlist",
+    "noFavorites": "No favorites",
+    "noFavoritesText": "Tap the star on a stock page to follow it here.",
+    "rankings": "Today's rankings",
+    "gainers": "Gainers",
+    "losers": "Losers",
+    "rankingNote": "Among the stocks available in the app. A ranking is not a recommendation.",
+    "exchanges": "Stock exchanges",
+    "sectors": "By sector",
+    "names": {
+      "SIX": "SIX Swiss Exchange",
+      "EURONEXT": "Euronext",
+      "XETRA": "Xetra",
+      "LSE": "London Stock Exchange",
+      "NYSE": "New York",
+      "TSE": "Tokyo Stock Exchange"
+    }
+  },
+  "marketStatus": {
+    "open": "Open",
+    "closed": "Closed",
+    "lunch": "Break, resumes at {{time}}",
+    "closesAt": "Closes at {{time}}",
+    "opensAt": "Opens at {{time}}",
+    "opensOn": "Opens {{date}}",
+    "holiday": "holiday"
+  },
+  "portfolio": {
+    "title": "Portfolio",
+    "addOperation": "Add a transaction",
+    "positions": "Positions",
+    "history": "History",
+    "stats": "Statistics",
+    "emptyTitle": "No positions",
+    "emptyText": "Record a purchase to start tracking your portfolio.",
+    "positionsCount_one": "{{count}} position",
+    "positionsCount_other": "{{count}} positions",
+    "sortBy": "Sort by",
+    "sort": {
+      "value": "Value",
+      "performance": "Performance",
+      "day": "Day change",
+      "name": "Name"
+    },
+    "noPrice": "price unavailable",
+    "changeNote": "The % shows the gain/loss compared with your average cost.",
+    "changeDayNote": "The % shows the change since the previous close.",
+    "noOperations": "No transactions"
+  },
+  "position": {
+    "value": "Value",
+    "quantity": "Quantity",
+    "avgCost": "Average cost",
+    "avgCostHelp": "Average cost: average price paid per share, purchase fees included.",
+    "invested": "Amount invested",
+    "dayChange": "Day change",
+    "realized": "Realized gains (sales)",
+    "dividends": "Net dividends",
+    "weight": "Portfolio weight",
+    "operations": "Transactions",
+    "seeStock": "Stock page"
+  },
+  "tx": {
+    "newTitle": "New transaction",
+    "editTitle": "Edit transaction",
+    "types": {
+      "BUY": "Buy",
+      "SELL": "Sell",
+      "DIVIDEND": "Dividend"
+    },
+    "typesPlural": {
+      "BUY": "Buys",
+      "SELL": "Sells",
+      "DIVIDEND": "Dividends"
+    },
+    "chooseStock": "Choose a stock",
+    "currentPrice": "price",
+    "quantity": "Quantity",
+    "sharesHeld": "Shares held",
+    "price": "Unit price ({{currency}})",
+    "dividendPerShare": "Dividend per share ({{currency}})",
+    "fees": "Fees ({{currency}})",
+    "withholding": "Tax withheld ({{currency}})",
+    "date": "Date",
+    "note": "Note (optional)",
+    "heldAtDate": "Shares held on this date: {{quantity}}",
+    "totalCost": "Total cost",
+    "totalProceeds": "Amount received",
+    "netDividend": "Net dividend",
+    "added": "Transaction added",
+    "updated": "Transaction updated",
+    "deleted": "Transaction deleted",
+    "delete": "Delete transaction",
+    "deleteTitle": "Delete this transaction?",
+    "deleteText": "Portfolio figures will be recalculated. This cannot be undone."
+  },
+  "stats": {
+    "realized": "Realized gains",
+    "dividends": "Dividends received",
+    "fees": "Fees paid",
+    "operations": "Transactions",
+    "operationsDetail": "buys / sells / dividends",
+    "capital": "Value and invested capital",
+    "capitalNote": "Dotted line: invested capital. Curve: portfolio value.",
+    "dividendsByMonth": "Dividends by month",
+    "noDividends": "No dividends recorded.",
+    "realizedByYear": "Realized gains by year",
+    "noSales": "No sales recorded.",
+    "closedPositions": "Closed positions",
+    "realizedShort": "Result (sales + dividends)",
+    "currencyNote": "Amounts converted to {{currency}} at the current exchange rate."
+  },
+  "stock": {
+    "watch": "Add to watchlist",
+    "unwatch": "Remove from watchlist",
+    "today": "Today",
+    "historyUnavailable": "Price history is not available with the data provider's free plan.",
+    "periodChange": "Change over {{period}}",
+    "add": "Add",
+    "alert": "Alert",
+    "compare": "Compare",
+    "myPosition": "My position",
+    "info": "Information",
+    "sector": "Sector",
+    "country": "Country",
+    "currency": "Currency",
+    "previousClose": "Previous close",
+    "dayRange": "Day low – high",
+    "periodRange": "Low – high ({{period}})",
+    "upcoming": "Upcoming events",
+    "marketHours": "Exchange hours"
+  },
+  "compare": {
+    "title": "Compare",
+    "add": "Add a stock",
+    "hint": "Add at least two stocks to compare their performance in %.",
+    "unavailable": "History unavailable for: {{symbols}}",
+    "performance": "Performance over {{period}}",
+    "note": "Past performance, in % in each stock's currency. It does not predict future performance."
+  },
+  "news": {
+    "title": "News",
+    "feed": "Feed",
+    "calendar": "Calendar",
+    "forYou": "For you",
+    "sponsored": "Sponsored",
+    "fictional": "Fictional",
+    "inPortfolio": "In portfolio",
+    "empty": "No news",
+    "emptyText": "Enable more categories in the content settings.",
+    "demoNote": "Demo mode: news items are fictional examples written to illustrate the app.",
+    "noEvents": "No upcoming events",
+    "calendarDemoNote": "Demo mode: fictional dates and amounts. Real dates are published by each company.",
+    "calendarLiveNote": "Earnings dates provided by Finnhub, subject to change by the companies.",
+    "readSource": "Read the article at the source",
+    "sponsoredExplain": "Sponsored content: paid for by a partner. Vigie does not recommend this product or service.",
+    "categories": {
+      "general": "Markets",
+      "portfolio": "My companies",
+      "opportunities": "Discover",
+      "dividends": "Dividends",
+      "economy": "Economy",
+      "education": "Learn",
+      "partners": "Partners",
+      "brokers": "Brokers"
+    }
+  },
+  "calendar": {
+    "types": {
+      "DIVIDEND": "Dividend",
+      "EARNINGS": "Earnings",
+      "ECONOMIC": "Economy",
+      "IPO": "IPO"
+    },
+    "events": {
+      "dividend": "{{name}}: ex-dividend date ({{amount}})",
+      "earnings": "{{name}}: earnings release",
+      "snb": "Swiss National Bank: monetary policy decision",
+      "ecb": "European Central Bank: rate decision",
+      "fed": "US Federal Reserve: rate decision",
+      "cpi": "Inflation release (consumer price index)",
+      "ipo": "Planned IPO (example)"
+    }
+  },
+  "demoNews": {
+    "company1": {
+      "title": "{{name}} presents its strategy at its investor day",
+      "summary": "Fictional example: {{name}} ({{symbol}}) management outlined its priorities for the coming years. This text illustrates news about a company you follow."
+    },
+    "company2": {
+      "title": "{{name}}: an analyst revises their estimate",
+      "summary": "Fictional example: a bank changed its estimate for {{name}}. Analyst views are opinions, not certainties."
+    },
+    "company3": {
+      "title": "{{name}} announces a new partnership",
+      "summary": "Fictional example: {{name}} ({{symbol}}) announced a commercial agreement in the {{sector}} sector."
+    },
+    "company4": {
+      "title": "Unusual volume on {{name}} shares",
+      "summary": "Fictional example: trading in {{symbol}} was heavier than usual today. High volume says nothing about the future direction of the price."
+    },
+    "dividend": {
+      "title": "{{name}}: next dividend on {{date}}",
+      "summary": "Fictional example: {{name}} will pay a dividend of {{amount}} per share. The net amount received depends on withholding tax."
+    },
+    "earnings": {
+      "title": "{{name}} will report earnings on {{date}}",
+      "summary": "Fictional example: earnings releases can cause larger price swings than usual."
+    },
+    "diversify": {
+      "title": "Your portfolio has no {{sector}} stocks",
+      "summary": "Information: spreading investments across several sectors is one way to reduce risk. Vigie does not recommend any particular stock."
+    },
+    "centralBank": {
+      "title": "Central banks: markets await the next decisions",
+      "summary": "Fictional example: interest-rate decisions often affect stock markets and currencies."
+    },
+    "inflation": {
+      "title": "Inflation: new figures released this week",
+      "summary": "Fictional example: inflation measures rising prices. It influences interest rates and therefore company valuations."
+    },
+    "markets": {
+      "title": "Mixed session on European markets",
+      "summary": "Fictional example: indices moved differently by sector, with {{sector}} among the most active."
+    },
+    "sector": {
+      "title": "The {{sector}} sector in the spotlight",
+      "summary": "Fictional example: several {{sector}} companies released information this week."
+    },
+    "ipo": {
+      "title": "An IPO expected this quarter",
+      "summary": "Fictional example: a new company plans to go public. IPOs can be very volatile."
+    },
+    "education1": {
+      "title": "Understanding average cost",
+      "summary": "Average cost is the average price paid per share, fees included. Vigie uses it as the reference to calculate your gain or loss."
+    },
+    "education2": {
+      "title": "Gross or net dividend: what's the difference?",
+      "summary": "The gross dividend is announced by the company. The net is what you receive after withholding tax (35% in Switzerland, reclaimable under conditions)."
+    },
+    "partner": {
+      "title": "Sample ad: budgeting app",
+      "summary": "This is an example of sponsored content, shown only if you accepted it in the settings. There is no real partner in this version."
+    },
+    "broker": {
+      "title": "Sample ad: online broker",
+      "summary": "This is an example of a broker advertisement. Always compare fees and conditions before opening an account. Fictional content."
+    }
+  },
+  "alerts": {
+    "title": "Price alerts",
+    "create": "Create an alert",
+    "newTitle": "New alert",
+    "editTitle": "Edit alert",
+    "emptyTitle": "No alerts",
+    "emptyText": "Get notified when a stock reaches a price or moves sharply.",
+    "kind": "Alert type",
+    "thresholdPrice": "Price ({{currency}})",
+    "thresholdPct": "Threshold (%)",
+    "frequency": "Frequency",
+    "active": "Active",
+    "met": "Reached",
+    "saved": "Alert saved",
+    "deleted": "Alert deleted",
+    "delete": "Delete alert",
+    "lastTriggered": "last on {{date}}",
+    "currentGain": "Currently: {{pct}}.",
+    "notificationsOff": "Notifications are off: alerts are only shown inside the app.",
+    "note": "Alerts are checked on every price update (every 60 seconds) while the app is open or recently in the background. They inform, they do not advise.",
+    "notifyTitle": "Alert · {{name}}",
+    "errors": {
+      "threshold": "The threshold must be a positive number.",
+      "noPosition": "This alert type requires a position in your portfolio."
+    },
+    "kindNames": {
+      "PRICE_ABOVE": "Price rises above",
+      "PRICE_BELOW": "Price falls below",
+      "DAY_UP": "Daily gain greater than",
+      "DAY_DOWN": "Daily drop greater than",
+      "POSITION_GAIN": "My position gains more than",
+      "POSITION_LOSS": "My position loses more than"
+    },
+    "kinds": {
+      "PRICE_ABOVE": "Price above {{value}}",
+      "PRICE_BELOW": "Price below {{value}}",
+      "DAY_UP": "Daily gain over {{value}}",
+      "DAY_DOWN": "Daily drop over {{value}}",
+      "POSITION_GAIN": "Position gain over {{value}}",
+      "POSITION_LOSS": "Position loss over {{value}}"
+    },
+    "help": {
+      "PRICE_ABOVE": "You will be notified when the price reaches or exceeds this level.",
+      "PRICE_BELOW": "You will be notified when the price falls to or below this level.",
+      "DAY_UP": "Change compared with the previous close.",
+      "DAY_DOWN": "Change compared with the previous close.",
+      "POSITION_GAIN": "Compared with your average cost.",
+      "POSITION_LOSS": "Compared with your average cost. Useful to monitor a significant loss risk."
+    },
+    "frequencies": {
+      "ONCE": "Only once",
+      "DAILY": "At most once a day",
+      "HOURLY": "At most once an hour"
+    },
+    "notify": {
+      "PRICE_ABOVE": "{{name}} is at {{value}}, above your threshold of {{threshold}}.",
+      "PRICE_BELOW": "{{name}} is at {{value}}, below your threshold of {{threshold}}.",
+      "DAY_UP": "{{name}} is up {{value}} today (threshold: {{threshold}}).",
+      "DAY_DOWN": "{{name}} is down {{value}} today (threshold: {{threshold}}).",
+      "POSITION_GAIN": "Your {{name}} position shows {{value}} versus average cost (threshold: {{threshold}}).",
+      "POSITION_LOSS": "Your {{name}} position shows {{value}} versus average cost (threshold: {{threshold}})."
+    }
+  },
+  "notif": {
+    "enabled": "Allow notifications",
+    "groupMarkets": "Exchange openings",
+    "marketOpen": "Notify me at the opening",
+    "marketOpenHelp": "One notification at the opening time of each selected exchange, on trading days only.",
+    "localTime": "local time",
+    "holidaysNote": "Weekends and each exchange's holidays are taken into account. Times are converted to your time zone, daylight saving included.",
+    "groupAlerts": "Price alerts",
+    "priceUp": "Rise alerts",
+    "priceDown": "Drop alerts",
+    "manageAlerts": "Manage my alerts",
+    "alertsNote": "Price alerts are checked while the app is active. A server-side (push) service would be required to check them while the app is closed.",
+    "groupOther": "Other",
+    "weeklyRecap": "Weekly summary",
+    "weeklyRecapHelp": "On Friday at 6 pm, a reminder to review the week's performance.",
+    "nextOpenings": "Next openings",
+    "test": "Send a test notification",
+    "testTitle": "Vigie · Test",
+    "testBody": "Notifications work on this device.",
+    "testSent": "Test notification sent",
+    "denied": "Notifications denied by the device",
+    "deniedHelp": "Notifications are blocked. Allow them in the phone settings (Apps › Vigie › Notifications).",
+    "unsupported": "This browser does not support notifications. They work in the Android app.",
+    "marketOpenTitle": "{{flag}} {{market}} is open",
+    "marketOpenBody": "The {{city}} exchange has just opened ({{local}} local time, {{time}} your time).",
+    "recapTitle": "Your week on the markets",
+    "recapBody": "Markets are closing for the weekend: check how your portfolio did.",
+    "channels": {
+      "markets": "Exchange openings",
+      "alerts": "Price alerts",
+      "recap": "Weekly summary"
+    },
+    "exactHelp": "Notifications may arrive a few minutes late. To get them right at the market opening, allow “Alarms & reminders” for Vigie.",
+    "exactAllow": "Allow exact timing"
+  },
+  "content": {
+    "categories": "News categories",
+    "ads": "Advertising",
+    "adsEnabled": "Show advertising content",
+    "adsHelp": "Off: no ads are shown.",
+    "sponsored": "Sponsored content in the feed",
+    "adsNote": "Sponsored content is always marked with the “Sponsored” label and limited to one every five articles.",
+    "help": {
+      "portfolio": "News about companies you own or follow",
+      "general": "General market trends",
+      "dividends": "Ex-dividend dates and amounts",
+      "economy": "Central banks, inflation, economy",
+      "opportunities": "Sectors and companies you don't follow yet",
+      "education": "Guides to understand the stock market",
+      "partners": "Partner offers (sponsored)",
+      "brokers": "Broker ads (sponsored)"
+    }
+  },
+  "prefs": {
+    "display": "Display",
+    "theme": "Theme",
+    "themes": {
+      "system": "System",
+      "light": "Light",
+      "dark": "Dark"
+    },
+    "language": "Language",
+    "currency": "Base currency",
+    "timezone": "Time zone",
+    "device": "device",
+    "discreet": "Discreet mode",
+    "discreetHelp": "Hides your personal amounts (useful in public).",
+    "dashboard": "Home",
+    "goal": "Value goal ({{currency}})",
+    "goalPlaceholder": "e.g. 50000",
+    "data": "Data",
+    "dataSource": "Price source",
+    "modes": {
+      "demo": "Demo (fictional)",
+      "live": "Live (Finnhub)"
+    },
+    "liveHelp": "Live mode: Finnhub prices (US stocks with the free plan). Other exchanges remain unavailable.",
+    "liveUnavailable": "Live mode unavailable: no Finnhub API key is configured (see README).",
+    "sampleLoaded": "Sample portfolio loaded",
+    "clear": "Erase all my transactions",
+    "clearTitle": "Erase the portfolio?",
+    "clearText": "All transactions and history will be deleted. Your settings and alerts are kept.",
+    "cleared": "Portfolio erased"
+  },
+  "profile": {
+    "title": "Profile",
+    "saved": "Profile saved",
+    "memberSince": "Account created on {{date}}",
+    "changePassword": "Change password",
+    "currentPassword": "Current password",
+    "newPassword": "New password",
+    "passwordChanged": "Password changed",
+    "logout": "Sign out",
+    "delete": "Delete my account",
+    "deleteTitle": "Delete the account?",
+    "deleteText": "Your account, portfolio, alerts and settings will be permanently erased from this device.",
+    "deleteConfirm": "Delete permanently",
+    "privacy": "Your data stays on this device. The password is never stored in plain text: only a PBKDF2 hash is kept."
+  },
+  "settings": {
+    "title": "Settings",
+    "groupApp": "App",
+    "groupTools": "Tools",
+    "groupInfo": "Information",
+    "account": "Account",
+    "notifications": "Notifications",
+    "alerts": "Price alerts",
+    "content": "News and advertising",
+    "preferences": "Preferences",
+    "simulator": "Savings simulator",
+    "learn": "Learn",
+    "about": "About and privacy"
+  },
+  "sim": {
+    "initial": "Starting capital ({{currency}})",
+    "monthly": "Monthly contribution ({{currency}})",
+    "rate": "Assumed annual return: {{rate}}%",
+    "years": "Duration: {{years}} years",
+    "final": "Estimated value",
+    "invested": "Total contributed",
+    "interest": "Compound interest",
+    "disclaimer": "Educational simulation: the return is an assumption you choose, constant every year. Real markets fluctuate and can fall. This is neither a forecast nor advice."
+  },
+  "learn": {
+    "intro": "The basics to understand the figures shown in Vigie. Informational content, no advice.",
+    "topics": {
+      "share": {
+        "title": "What is a share?",
+        "text": "A share is a small part of a company. Its price changes with supply and demand on the stock exchange.",
+        "example": "With 10 Nestlé shares, you own a tiny part of Nestlé."
+      },
+      "avgCost": {
+        "title": "Average cost",
+        "text": "The average price paid per share, purchase fees included. It changes with each purchase, but not when you sell.",
+        "example": "10 shares at 100 + 10 shares at 120, fees 10: average cost = (1000 + 1200 + 10) / 20 = 110.50."
+      },
+      "unrealized": {
+        "title": "Unrealized or realized gain",
+        "text": "Unrealized: gain or loss “on paper” as long as you haven't sold. Realized: final gain or loss after a sale.",
+        "example": "Average cost 110, price 130: +20 per share unrealized gain."
+      },
+      "dividend": {
+        "title": "Dividend",
+        "text": "Part of the profit paid to shareholders, often once a year in Switzerland. Tax may be withheld at source.",
+        "example": "Gross dividend CHF 3, 35% withholding tax: CHF 1.95 net per share."
+      },
+      "diversification": {
+        "title": "Diversification",
+        "text": "Spreading money across several companies, sectors and countries limits the impact of a problem at a single company.",
+        "example": "Vigie flags when a single company exceeds 25% of the portfolio."
+      },
+      "currency": {
+        "title": "Currency risk",
+        "text": "A US stock is priced in dollars. If the dollar falls against the franc, your position loses value in CHF even if the price doesn't move.",
+        "example": "Vigie converts everything to your currency using European Central Bank rates."
+      },
+      "fees": {
+        "title": "Fees",
+        "text": "Brokerage, custody fees, stamp duty: fees reduce returns, especially on small amounts.",
+        "example": "CHF 40 in fees on a CHF 500 purchase is 8% of the amount."
+      },
+      "volatility": {
+        "title": "Volatility",
+        "text": "How much a price moves. A very volatile stock can rise or fall sharply in a short time.",
+        "example": "A 10% rise in one day signals high volatility."
+      },
+      "marketHours": {
+        "title": "Exchange hours",
+        "text": "Each exchange has its own trading hours and holidays. Outside a session, the price shown is the last close.",
+        "example": "New York opens at 9:30 am local time, which is 3:30 pm in Switzerland most of the year."
+      },
+      "risk": {
+        "title": "Risk of loss",
+        "text": "The value of an equity investment can fall, sometimes sharply. Past performance does not guarantee future performance.",
+        "example": "Only invest money you won't need in the short term."
+      }
+    }
+  },
+  "about": {
+    "version": "Version {{version}}",
+    "notAdvice": "Vigie is a tracking and information tool. It provides no investment advice, no recommendation to buy or sell, and is not a licensed financial service.",
+    "dataTitle": "Data sources",
+    "dataDemo": "Demo mode: prices, history, news and calendar are FICTIONAL, generated by the app. Company names are real, but prices are not. All such data carries the “DEMO” or “Fictional” label.",
+    "dataLive": "Live mode: prices and news provided by Finnhub (finnhub.io). Prices may be delayed.",
+    "fx": "Exchange rates",
+    "fxEcb": "ECB, published {{date}}",
+    "fxFallback": "Approximate rates (offline)",
+    "hours": "Hours and holidays",
+    "hoursValue": "Official exchange rules",
+    "marketsTitle": "Exchanges covered",
+    "marketsText": "Local hours of the continuous session. Half days and exceptional closures: see each exchange's official website.",
+    "lunch": "break",
+    "privacyTitle": "Privacy",
+    "privacy1": "Your account and portfolio are stored only on this device. No personal data is sent to a Vigie server.",
+    "privacy2": "The password is protected by a PBKDF2 hash (100,000 iterations, random salt). It is never stored in plain text.",
+    "privacy3": "Only stock symbols are sent to the price and exchange-rate providers. You can delete your account at any time.",
+    "projectTitle": "Project",
+    "project": "App built for module 335 (Develop a mobile application), with Ionic React and Capacitor."
+  }
+}

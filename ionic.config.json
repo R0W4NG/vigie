@@ -1,0 +1,7 @@
+{
+  "name": "vigie",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "react-vite"
+}

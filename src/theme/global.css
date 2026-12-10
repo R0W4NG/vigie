@@ -1,0 +1,389 @@
+/* Styles communs à tous les écrans de Vigie */
+
+ion-content {
+  --padding-bottom: 24px;
+}
+
+ion-title {
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+/* Chiffres alignés (les colonnes de montants ne "dansent" pas) */
+.num {
+  font-variant-numeric: tabular-nums;
+}
+
+.muted {
+  color: var(--vigie-muted);
+}
+
+.gain {
+  color: var(--vigie-gain);
+}
+
+.loss {
+  color: var(--vigie-loss);
+}
+
+/* ----- Cartes ----- */
+.v-card {
+  background: var(--vigie-card);
+  border: 1px solid var(--vigie-card-border);
+  border-radius: 18px;
+  padding: 16px;
+  margin: 0 16px 14px;
+}
+
+.v-card.flush {
+  padding: 6px 0;
+}
+
+.v-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.v-card.flush .v-card-header {
+  padding: 10px 16px 0;
+}
+
+.v-card-title {
+  font-size: 0.95rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+.v-card-link {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--vigie-accent);
+  text-decoration: none;
+  cursor: pointer;
+  background: none;
+  border: none;
+  padding: 0;
+}
+
+.v-section-label {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-weight: 700;
+  color: var(--vigie-muted);
+  margin: 18px 20px 8px;
+}
+
+/* Liste dans une carte : pas de fond, séparateurs discrets */
+.v-card ion-list,
+.v-card ion-item {
+  --background: transparent;
+  background: transparent;
+}
+
+.v-card ion-item {
+  --padding-start: 16px;
+  --inner-padding-end: 16px;
+  --border-color: var(--vigie-card-border);
+}
+
+/* ----- Indicateur de variation (pastille verte / rouge) ----- */
+.v-change {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  font-weight: 600;
+  font-size: 0.82rem;
+  padding: 2px 8px;
+  border-radius: 999px;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+.v-change.up {
+  color: var(--vigie-gain);
+  background: var(--vigie-gain-bg);
+}
+
+.v-change.down {
+  color: var(--vigie-loss);
+  background: var(--vigie-loss-bg);
+}
+
+.v-change.flat {
+  color: var(--vigie-muted);
+  background: rgba(var(--ion-text-color-rgb), 0.06);
+}
+
+.v-change.plain {
+  background: none;
+  padding: 0;
+}
+
+/* ----- Avatar d'une action (initiales colorées) ----- */
+.v-avatar {
+  width: 38px;
+  height: 38px;
+  border-radius: 12px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 0.78rem;
+  color: #fff;
+  flex-shrink: 0;
+  letter-spacing: -0.02em;
+}
+
+/* ----- Badges ----- */
+.v-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.66rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 3px 7px;
+  border-radius: 6px;
+}
+
+.v-badge.demo {
+  background: rgba(var(--ion-color-warning-rgb), 0.15);
+  color: var(--ion-color-warning);
+}
+
+.v-badge.sponsored {
+  background: rgba(var(--ion-color-warning-rgb), 0.15);
+  color: var(--ion-color-warning);
+}
+
+.v-badge.info {
+  background: rgba(var(--ion-color-secondary-rgb), 0.12);
+  color: var(--ion-color-secondary);
+}
+
+.v-badge.open {
+  background: var(--vigie-gain-bg);
+  color: var(--vigie-gain);
+}
+
+.v-badge.closed {
+  background: rgba(var(--ion-text-color-rgb), 0.07);
+  color: var(--vigie-muted);
+}
+
+/* ----- Segments horizontaux défilables ----- */
+.v-chips {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  padding: 0 16px 10px;
+  scrollbar-width: none;
+}
+
+.v-chips::-webkit-scrollbar {
+  display: none;
+}
+
+.v-chips ion-chip {
+  flex-shrink: 0;
+  margin: 0;
+}
+
+/* ----- Ligne "label / valeur" ----- */
+.v-kv {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  padding: 7px 0;
+  font-size: 0.9rem;
+  border-bottom: 1px solid var(--vigie-card-border);
+}
+
+.v-kv:last-child {
+  border-bottom: none;
+}
+
+.v-kv span:first-child {
+  color: var(--vigie-muted);
+}
+
+.v-kv span:last-child {
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+
+.v-grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.v-stat {
+  background: rgba(var(--ion-text-color-rgb), 0.035);
+  border-radius: 14px;
+  padding: 12px;
+}
+
+.v-stat-label {
+  font-size: 0.72rem;
+  color: var(--vigie-muted);
+  margin-bottom: 4px;
+}
+
+.v-stat-value {
+  font-size: 1.02rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+/* ----- Messages ----- */
+.v-disclaimer {
+  font-size: 0.72rem;
+  line-height: 1.4;
+  color: var(--vigie-muted);
+  text-align: center;
+  padding: 8px 24px 4px;
+}
+
+.v-banner {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  margin: 0 16px 14px;
+  padding: 12px 14px;
+  border-radius: 14px;
+  font-size: 0.85rem;
+  line-height: 1.4;
+}
+
+.v-banner ion-icon {
+  font-size: 1.2rem;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.v-banner.warning {
+  background: rgba(var(--ion-color-warning-rgb), 0.12);
+  color: var(--ion-text-color);
+}
+
+.v-banner.warning ion-icon {
+  color: var(--ion-color-warning);
+}
+
+.v-banner.info {
+  background: rgba(var(--ion-color-secondary-rgb), 0.1);
+}
+
+.v-banner.info ion-icon {
+  color: var(--ion-color-secondary);
+}
+
+.v-banner.danger {
+  background: var(--vigie-loss-bg);
+}
+
+.v-banner.danger ion-icon {
+  color: var(--vigie-loss);
+}
+
+/* ----- État vide ----- */
+.v-empty {
+  text-align: center;
+  padding: 36px 28px;
+}
+
+.v-empty ion-icon {
+  font-size: 2.6rem;
+  color: var(--vigie-muted);
+  opacity: 0.6;
+}
+
+.v-empty h3 {
+  font-size: 1.05rem;
+  font-weight: 700;
+  margin: 10px 0 6px;
+}
+
+.v-empty p {
+  color: var(--vigie-muted);
+  font-size: 0.88rem;
+  margin: 0 0 16px;
+}
+
+/* ----- Graphiques ----- */
+.v-chart {
+  width: 100%;
+  height: 190px;
+  margin: 4px 0 6px;
+}
+
+.v-chart.small {
+  height: 150px;
+}
+
+.v-period {
+  margin-top: 4px;
+}
+
+.v-period ion-segment-button {
+  --padding-top: 0;
+  --padding-bottom: 0;
+  min-height: 30px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  min-width: 0;
+}
+
+.recharts-tooltip-wrapper {
+  outline: none;
+}
+
+.v-tooltip {
+  background: var(--vigie-card);
+  border: 1px solid var(--vigie-card-border);
+  border-radius: 10px;
+  padding: 6px 10px;
+  font-size: 0.78rem;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+  font-variant-numeric: tabular-nums;
+}
+
+/* ----- Formulaires ----- */
+.v-form ion-input,
+.v-form ion-select,
+.v-form ion-textarea {
+  margin-bottom: 14px;
+}
+
+.v-form .error {
+  color: var(--vigie-loss);
+  font-size: 0.85rem;
+  margin: 0 0 12px;
+}
+
+/* Desktop / tablette : on garde une largeur de téléphone lisible */
+@media (min-width: 900px) {
+  .v-page-width {
+    max-width: 720px;
+    margin: 0 auto;
+  }
+}
+
+/* Bouton de l'écran d'erreur (affiché hors des composants Ionic) */
+.v-crash-button {
+  margin-top: 12px;
+  padding: 12px 22px;
+  border: 0;
+  border-radius: 999px;
+  font: inherit;
+  font-weight: 700;
+  color: #fff;
+  background: var(--ion-color-primary);
+}

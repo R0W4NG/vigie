@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8" />
+<title>Vigie – Cahier des charges</title>
+<style>
+  @page { size: A4; margin: 16mm 16mm 18mm 16mm; }
+  :root {
+    --navy: #0b1f3a; --navy-2: #16325c; --ink: #1f2937; --muted: #6b7280;
+    --line: #e5e7eb; --soft: #f3f5f9; --green: #0f9d6b; --red: #d9434f; --gold: #c9a227;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { font-family: "Segoe UI", Roboto, Arial, sans-serif; color: var(--ink); font-size: 10.5pt; line-height: 1.45; margin: 0; }
+  h1, h2, h3 { color: var(--navy); margin: 0; }
+  h2 { font-size: 17pt; font-weight: 700; margin-bottom: 4mm; display: flex; align-items: center; gap: 3mm; }
+  h2 .num { display: inline-flex; width: 9mm; height: 9mm; border-radius: 50%; background: var(--navy); color: #fff; font-size: 11pt; align-items: center; justify-content: center; }
+  h3 { font-size: 11.5pt; margin-bottom: 1.5mm; }
+  p { margin: 0 0 2.5mm; }
+  ul { margin: 0; padding-left: 5mm; }
+  li { margin-bottom: 1mm; }
+  .page { page-break-after: always; }
+  .page:last-child { page-break-after: auto; }
+  .section { margin-bottom: 7mm; break-inside: avoid; }
+  .lead { font-size: 11.5pt; color: var(--navy-2); }
+  .muted { color: var(--muted); }
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 4mm; }
+  .grid3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 3.5mm; }
+  .card { border: 1px solid var(--line); border-radius: 3mm; padding: 3.5mm 4mm; background: #fff; break-inside: avoid; }
+  .card.soft { background: var(--soft); border-color: transparent; }
+  .card .ico { font-size: 15pt; line-height: 1; margin-bottom: 1.5mm; }
+  .card h3 { font-size: 11pt; }
+  .card ul { padding-left: 4mm; font-size: 9.6pt; }
+  .tag { display: inline-block; font-size: 8pt; font-weight: 600; padding: 0.6mm 2mm; border-radius: 2mm; background: #e8eef8; color: var(--navy-2); margin-right: 1mm; }
+  .tag.new { background: #e6f6ef; color: var(--green); }
+  table { width: 100%; border-collapse: collapse; font-size: 9.8pt; }
+  th { text-align: left; background: var(--navy); color: #fff; padding: 2mm 3mm; font-weight: 600; }
+  td { padding: 2mm 3mm; border-bottom: 1px solid var(--line); vertical-align: top; }
+  tr:nth-child(even) td { background: #fafbfd; }
+  .callout { border-left: 1.2mm solid var(--gold); background: #fbf8ec; padding: 3mm 4mm; border-radius: 0 2mm 2mm 0; font-size: 9.8pt; }
+  .footer-note { font-size: 8.5pt; color: var(--muted); margin-top: 4mm; }
+
+  /* ----- Couverture ----- */
+  .cover { height: 263mm; display: flex; flex-direction: column; justify-content: space-between;
+           background: linear-gradient(160deg, var(--navy) 0%, #12305a 60%, #1b4a7a 100%); color: #fff;
+           border-radius: 4mm; padding: 18mm 16mm; position: relative; overflow: hidden; }
+  .cover .brand { font-size: 46pt; font-weight: 800; letter-spacing: 1mm; color: #fff; }
+  .cover .tagline { font-size: 15pt; color: #cfe0f5; margin-top: 2mm; }
+  .cover .doc { font-size: 12pt; letter-spacing: 0.6mm; text-transform: uppercase; color: var(--gold); font-weight: 700; }
+  .cover .meta { font-size: 10.5pt; color: #d6e2f2; line-height: 1.7; }
+  .cover .meta b { color: #fff; }
+  .cover svg.chart { position: absolute; right: -10mm; bottom: 55mm; width: 150mm; opacity: 0.9; }
+  .eye { display: inline-flex; width: 16mm; height: 16mm; border-radius: 4mm; background: rgba(255,255,255,0.1); align-items: center; justify-content: center; margin-bottom: 6mm; }
+
+  /* ----- Maquette téléphone ----- */
+  .phone { width: 62mm; border: 2.2mm solid #111827; border-radius: 8mm; overflow: hidden; background: #f5f7fb; margin: 0 auto; box-shadow: 0 2mm 6mm rgba(0,0,0,0.15); }
+  .phone .bar { background: var(--navy); color: #fff; padding: 3mm 3.5mm 2.5mm; font-size: 8pt; }
+  .phone .bar .v { font-size: 15pt; font-weight: 700; margin-top: 0.5mm; }
+  .phone .bar .g { color: #6ee7b7; font-weight: 600; }
+  .phone .body { padding: 2.5mm; }
+  .phone .mini { background: #fff; border-radius: 2mm; padding: 2mm; margin-bottom: 2mm; font-size: 6.8pt; color: var(--muted); }
+  .phone .mini b { color: var(--ink); font-size: 7.6pt; }
+  .phone .tabs { display: grid; grid-template-columns: repeat(5, 1fr); border-top: 1px solid var(--line); background: #fff; font-size: 6.2pt; text-align: center; padding: 1.6mm 0; color: var(--muted); }
+  .phone .tabs .on { color: var(--navy); font-weight: 700; }
+  .phone .tabs span { display: block; font-size: 9pt; }
+  .row { display: flex; justify-content: space-between; }
+  .up { color: var(--green); font-weight: 600; } .down { color: var(--red); font-weight: 600; }
+</style>
+</head>
+<body>
+
+<!-- ===================== PAGE 1 : COUVERTURE ===================== -->
+<div class="page">
+  <div class="cover">
+    <div>
+      <div class="eye">
+        <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>
+      </div>
+      <div class="doc">Cahier des charges</div>
+      <div class="brand">VIGIE</div>
+      <div class="tagline">Ton portefeuille boursier, sous bonne garde.</div>
+    </div>
+
+    <svg class="chart" viewBox="0 0 300 120" fill="none">
+      <defs><linearGradient id="g" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#34d399" stop-opacity="0.45"/><stop offset="1" stop-color="#34d399" stop-opacity="0"/></linearGradient></defs>
+      <path d="M0 100 L25 92 L50 96 L75 80 L100 84 L125 66 L150 70 L175 52 L200 58 L225 38 L250 44 L275 22 L300 14 L300 120 L0 120 Z" fill="url(#g)"/>
+      <path d="M0 100 L25 92 L50 96 L75 80 L100 84 L125 66 L150 70 L175 52 L200 58 L225 38 L250 44 L275 22 L300 14" stroke="#34d399" stroke-width="2.5"/>
+      <circle cx="300" cy="14" r="4" fill="#34d399"/>
+    </svg>
+
+    <div class="meta">
+      <b>Projet :</b> application mobile de suivi d'investissements boursiers<br />
+      <b>Module :</b> 335 – Réaliser une application pour mobile<br />
+      <b>École :</b> Executive Knowledge, Lausanne<br />
+      <b>Auteur :</b> Rowan Gauderon<br />
+      <b>Date :</b> décembre 2026 · version 1.0
+    </div>
+  </div>
+</div>
+
+<!-- ===================== PAGE 2 : CONCEPT ===================== -->
+<div class="page">
+  <div class="section">
+    <h2><span class="num">1</span>Le concept</h2>
+    <p class="lead"><b>Vigie</b> est une application mobile qui permet à un investisseur de <b>suivre tout son portefeuille d'actions au même endroit</b>, d'être <b>prévenu au bon moment</b> (ouverture des bourses, mouvements importants) et de recevoir <b>des informations financières adaptées à ce qu'il possède</b>.</p>
+    <p class="muted">Le nom « Vigie » fait référence au marin qui surveille l'horizon depuis le mât : l'application surveille les marchés pour l'utilisateur.</p>
+  </div>
+
+  <div class="section">
+    <h2><span class="num">2</span>Objectif principal</h2>
+    <div class="callout">Aider chaque investisseur à <b>comprendre la situation de ses placements en quelques secondes</b> et à <b>prendre des décisions plus éclairées</b>, sans jamais lui dire quoi faire : l'application informe, elle ne conseille pas.</div>
+  </div>
+
+  <div class="section">
+    <h2><span class="num">3</span>Public cible</h2>
+    <div class="grid3">
+      <div class="card soft"><div class="ico">🌱</div><h3>Débutant</h3>Veut comprendre ses premiers placements. Interface simple, fiches pédagogiques, simulateur.</div>
+      <div class="card soft"><div class="ico">📊</div><h3>Intermédiaire</h3>Possède plusieurs actions. Veut voir ses gains, sa répartition et recevoir des alertes.</div>
+      <div class="card soft"><div class="ico">🎯</div><h3>Expérimenté</h3>Suit plusieurs marchés. Veut des alertes précises, un calendrier et un comparateur.</div>
+    </div>
+    <p class="footer-note">Utilisateurs principalement en Suisse et en Europe, avec des actions cotées sur plusieurs places (Suisse, Europe, États-Unis, Asie).</p>
+  </div>
+
+  <div class="section">
+    <h2><span class="num">4</span>Problèmes résolus</h2>
+    <table>
+      <tr><th style="width:48%">Problème de l'investisseur</th><th>Réponse de Vigie</th></tr>
+      <tr><td>Ses actions sont réparties chez plusieurs courtiers</td><td>Un portefeuille unique, avec la valeur totale et les gains/pertes calculés automatiquement</td></tr>
+      <tr><td>Il ne sait pas quand chaque bourse ouvre (fuseaux, jours fériés)</td><td>Notifications d'ouverture des marchés choisis, jours fériés pris en compte</td></tr>
+      <tr><td>Il rate des mouvements importants</td><td>Alertes personnalisées : prix cible, seuil de perte, % de variation</td></tr>
+      <tr><td>Il est noyé sous les informations financières</td><td>Un fil d'actualités trié selon son portefeuille et ses préférences</td></tr>
+      <tr><td>Il ne voit pas qu'il prend trop de risques</td><td>Détection d'une concentration excessive sur une entreprise, un secteur ou un pays</td></tr>
+    </table>
+  </div>
+</div>
+
+<!-- ===================== PAGE 3 : FONCTIONNALITÉS PRINCIPALES ===================== -->
+<div class="page">
+  <div class="section">
+    <h2><span class="num">5</span>Fonctionnalités principales</h2>
+    <div class="grid2">
+      <div class="card"><div class="ico">🏠</div><h3>Tableau de bord</h3>
+        <ul><li>Valeur totale, capital investi, gain/perte et performance en %</li><li>Graphique d'évolution : jour, semaine, mois, année, depuis le début</li><li>Répartition, meilleures et pires actions, dernières opérations</li><li>Blocs affichables / masquables selon ses besoins</li></ul></div>
+      <div class="card"><div class="ico">💼</div><h3>Gestion du portefeuille</h3>
+        <ul><li>Ajouter, modifier, supprimer des achats et des ventes</li><li>Quantité, prix d'achat, frais, prix actuel</li><li>Gains et pertes calculés automatiquement</li><li>Répartition par entreprise, secteur et pays</li></ul></div>
+      <div class="card"><div class="ico">🔔</div><h3>Notifications d'ouverture</h3>
+        <ul><li>Bourse suisse, européennes, américaine, asiatique</li><li>Horaires locaux, fuseaux horaires, jours fériés, fermetures exceptionnelles</li><li>L'utilisateur choisit les marchés qui l'intéressent</li><li>Vraies notifications sur le téléphone, même app fermée</li></ul></div>
+      <div class="card"><div class="ico">⚡</div><h3>Alertes personnalisées</h3>
+        <ul><li><span class="up">Hausse</span> : prix cible atteint, forte progression en %</li><li><span class="down">Baisse</span> : seuil minimum, perte en %, position à risque</li><li>Choix de la fréquence (une fois, une fois par jour…)</li><li>Messages neutres : jamais « vendez » ou « achetez »</li></ul></div>
+      <div class="card"><div class="ico">📰</div><h3>Actualités personnalisées</h3>
+        <ul><li>Entreprises du portefeuille en priorité</li><li>Résultats, dividendes, fusions, banques centrales, introductions en bourse…</li><li>Chaque catégorie activable / désactivable</li><li>Contenus sponsorisés <b>toujours étiquetés</b></li></ul></div>
+      <div class="card"><div class="ico">🔎</div><h3>Recherche et découverte</h3>
+        <ul><li>Recherche par nom ou symbole (ex. « Nestlé », « AAPL »)</li><li>Fiche entreprise avant d'ajouter une action</li><li>Favoris, classements hausses / baisses, secteurs</li><li>Comparateur de plusieurs actions</li></ul></div>
+      <div class="card"><div class="ico">📜</div><h3>Historique et statistiques</h3>
+        <ul><li>Achats, ventes et dividendes reçus</li><li>Gains et pertes réalisés</li><li>Évolution du capital investi, graphiques clairs</li></ul></div>
+      <div class="card"><div class="ico">⚙️</div><h3>Paramètres complets</h3>
+        <ul><li>Compte et profil, notifications, annonces</li><li>Devise (CHF, EUR, USD), langue (FR, EN)</li><li>Thème clair / sombre, fuseau horaire, affichage</li></ul></div>
+    </div>
+  </div>
+</div>
+
+<!-- ===================== PAGE 4 : SECONDAIRES + ORGANISATION ===================== -->
+<div class="page">
+  <div class="section">
+    <h2><span class="num">6</span>Fonctionnalités secondaires</h2>
+    <div class="grid3">
+      <div class="card soft"><h3>📅 Calendrier</h3>Dividendes, publications de résultats, décisions des banques centrales.</div>
+      <div class="card soft"><h3>⚠️ Diversification</h3>Avertit si une entreprise, un secteur ou un pays pèse trop lourd.</div>
+      <div class="card soft"><h3>🙈 Mode discret</h3>Masque tous les montants d'un geste, utile dans les transports.</div>
+      <div class="card soft"><h3>🧮 Simulateur</h3>Calcule la valeur future d'un placement avec versements réguliers.</div>
+      <div class="card soft"><h3>🏁 Objectif</h3>Un objectif personnel avec barre de progression.</div>
+      <div class="card soft"><h3>🎓 Apprendre</h3>Fiches courtes : dividende, diversification, ETF, volatilité…</div>
+    </div>
+    <p class="footer-note">Volontairement écarté pour garder l'application simple : achat/vente réels, cryptomonnaies, réseau social, analyse technique avancée.</p>
+  </div>
+
+  <div class="section">
+    <h2><span class="num">7</span>Organisation de l'application</h2>
+    <div style="display:grid; grid-template-columns: 70mm 1fr; gap: 6mm; align-items: center;">
+      <div class="phone">
+        <div class="bar">Valeur du portefeuille<div class="v">CHF 48 215.40</div><span class="g">▲ +6 842.10 (+16.5 %)</span></div>
+        <div class="body">
+          <div class="mini"><b>Évolution</b> · 1J 1S <b>1M</b> 1A Tout
+            <svg viewBox="0 0 100 26" style="width:100%;height:12mm"><path d="M0 22 L12 18 L24 20 L36 13 L48 15 L60 9 L72 11 L84 5 L100 3" fill="none" stroke="#0f9d6b" stroke-width="1.6"/></svg></div>
+          <div class="mini"><div class="row"><b>Meilleure</b><span class="up">+4.2 %</span></div><div class="row"><b>Plus forte baisse</b><span class="down">−2.8 %</span></div></div>
+          <div class="mini"><b>Marchés</b> · SIX ouvert · New York ouvre à 15:30</div>
+        </div>
+        <div class="tabs"><div class="on"><span>🏠</span>Accueil</div><div><span>💼</span>Portef.</div><div><span>📈</span>Marchés</div><div><span>📰</span>Actus</div><div><span>⚙️</span>Réglages</div></div>
+      </div>
+      <div>
+        <p>Une <b>barre de navigation en bas de l'écran</b> donne accès aux 5 espaces :</p>
+        <table>
+          <tr><th style="width:30%">Onglet</th><th>Contenu</th></tr>
+          <tr><td>🏠 Accueil</td><td>Tableau de bord personnalisable</td></tr>
+          <tr><td>💼 Portefeuille</td><td>Positions, historique, statistiques, ajout d'opérations</td></tr>
+          <tr><td>📈 Marchés</td><td>Recherche, fiches entreprises, favoris, classements, comparateur</td></tr>
+          <tr><td>📰 Actus</td><td>Fil personnalisé et calendrier</td></tr>
+          <tr><td>⚙️ Réglages</td><td>Profil, alertes, marchés suivis, préférences, outils</td></tr>
+        </table>
+        <p class="footer-note">Avant d'accéder à l'application : écran de connexion / inscription. Les informations sont présentées sous forme de <b>cartes</b>, avec un code couleur constant (vert = hausse, rouge = baisse).</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ===================== PAGE 5 : TECHNOLOGIES + DONNÉES ===================== -->
+<div class="page">
+  <div class="section">
+    <h2><span class="num">8</span>Technologies utilisées</h2>
+    <p>Le projet reprend <b>les outils vus en cours</b> (exercices 1 à 9) et en ajoute trois, chacun pour un besoin précis.</p>
+    <table>
+      <tr><th style="width:34%">Outil</th><th>À quoi il sert</th><th style="width:20%">Origine</th></tr>
+      <tr><td>Ionic React + Capacitor</td><td>Créer l'application mobile Android à partir de React</td><td><span class="tag">vu en cours</span></td></tr>
+      <tr><td>React Router (onglets)</td><td>Navigation entre les écrans, barre du bas</td><td><span class="tag">vu en cours</span></td></tr>
+      <tr><td>TypeScript</td><td>Éviter les erreurs dans les calculs financiers</td><td><span class="tag">vu en cours</span></td></tr>
+      <tr><td>Capacitor Preferences</td><td>Sauvegarder comptes et portefeuille sur le téléphone</td><td><span class="tag">vu en cours</span></td></tr>
+      <tr><td>i18next</td><td>Application en français et en anglais</td><td><span class="tag">vu en cours</span></td></tr>
+      <tr><td>Axios</td><td>Récupérer les cours et actualités depuis Internet</td><td><span class="tag">vu en cours</span></td></tr>
+      <tr><td>Local Notifications</td><td>Envoyer de vraies notifications sur le téléphone</td><td><span class="tag new">nouveau</span></td></tr>
+      <tr><td>Recharts</td><td>Graphiques interactifs (courbes, répartition)</td><td><span class="tag new">nouveau</span></td></tr>
+      <tr><td>React Context</td><td>Partager les données entre tous les écrans</td><td><span class="tag new">nouveau</span></td></tr>
+      <tr><td>Android Studio</td><td>Tester l'application sur un téléphone émulé</td><td><span class="tag">vu en cours</span></td></tr>
+    </table>
+  </div>
+
+  <div class="section">
+    <h2><span class="num">9</span>Données et sources</h2>
+    <div class="grid2">
+      <div class="card"><h3>📈 Cours boursiers et actualités</h3>Source réelle : <b>Finnhub</b> (clé gratuite). Sans clé, l'application fonctionne en <b>mode démonstration</b> avec des données <b>fictives clairement signalées</b> (badge « DÉMO »).</div>
+      <div class="card"><h3>💱 Taux de change</h3>Source réelle : <b>Frankfurter</b>, qui publie les taux officiels de la Banque centrale européenne.</div>
+      <div class="card"><h3>🕘 Horaires des bourses</h3>Calculés par l'application : horaires locaux, fuseaux, jours fériés (y compris Pâques), fermetures exceptionnelles.</div>
+      <div class="card"><h3>🔔 Notifications</h3>Programmées directement dans le téléphone. Évolution prévue : un serveur pour envoyer des alertes « push » en continu.</div>
+    </div>
+  </div>
+</div>
+
+<!-- ===================== PAGE 6 : SÉCURITÉ + RÉSULTATS ===================== -->
+<div class="page">
+  <div class="section">
+    <h2><span class="num">10</span>Sécurité et fiabilité</h2>
+    <div class="grid2">
+      <div class="card soft"><h3>🔒 Comptes protégés</h3>Mots de passe jamais enregistrés en clair (chiffrement à sens unique renforcé).</div>
+      <div class="card soft"><h3>📱 Données privées</h3>Le portefeuille reste sur le téléphone. Seuls les symboles boursiers sont envoyés aux sources de cours.</div>
+      <div class="card soft"><h3>✅ Saisies vérifiées</h3>Impossible d'enregistrer une quantité négative ou de vendre plus que ce qu'on possède.</div>
+      <div class="card soft"><h3>🧪 Calculs testés</h3>Gains, pertes et horaires de marché vérifiés par des tests automatiques.</div>
+      <div class="card soft"><h3>📶 Sans réseau</h3>Les dernières données restent affichées, avec un message clair.</div>
+      <div class="card soft"><h3>⚖️ Pas de conseil</h3>Mention permanente : les informations ne constituent pas un conseil financier.</div>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2><span class="num">11</span>Résultats attendus</h2>
+    <table>
+      <tr><th style="width:6%">#</th><th>Livrable</th><th style="width:38%">Critère de réussite</th></tr>
+      <tr><td>1</td><td>Application Android fonctionnelle (émulateur Android Studio)</td><td>Les 5 onglets sont utilisables, sans plantage</td></tr>
+      <tr><td>2</td><td>Gestion complète d'un portefeuille</td><td>Ajout, modification, suppression ; gains/pertes justes</td></tr>
+      <tr><td>3</td><td>Notifications réelles</td><td>Une notification arrive à l'ouverture d'un marché choisi</td></tr>
+      <tr><td>4</td><td>Alertes de prix</td><td>Une alerte se déclenche quand la condition est remplie</td></tr>
+      <tr><td>5</td><td>Personnalisation</td><td>Langue, devise, thème et préférences d'actualités appliqués partout</td></tr>
+      <tr><td>6</td><td>Documentation</td><td>Installation, lancement, configuration de la clé API</td></tr>
+    </table>
+  </div>
+
+  <div class="callout"><b>Avertissement.</b> Vigie est un outil de suivi et d'information. Les données affichées sont indicatives et ne constituent en aucun cas un conseil en investissement. En mode démonstration, les cours et actualités sont fictifs.</div>
+</div>
+
+</body>
+</html>
